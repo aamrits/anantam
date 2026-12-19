@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "source": "NASA Image and Video Library",
+  "sourceUrl": "https://images.nasa.gov/",
+  "fetchedAt": "2026-12-18T18:46:47.520Z",
+  "maxImagesPerTelescope": 25,
+  "imagesByTelescope": {
+    "hubble": [
+      {
+        "nasaId": "NHQ202606050006",
+        "url": "https://images-assets.nasa.gov/image/NHQ202606050006/NHQ202606050006~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi",
+        "credit": "NASA/Aubrey Gemignani",
+        "dateCreated": "2026-06-05T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202606050010",
+        "url": "https://images-assets.nasa.gov/image/NHQ202606050010/NHQ202606050010~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi",
+        "credit": "NASA/Aubrey Gemignani",
+        "dateCreated": "2026-06-05T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA26703",
+        "url": "https://images-assets.nasa.gov/image/PIA26703/PIA26703~medium.jpg",
+        "width": 1280,
+        "height": 720,
+        "altText": "Dark Matter Revealed in Webb, Hubble Observations",
+        "credit": "NASA/STScI/A. Pagan",
+        "dateCreated": "2026-01-26T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA26462",
+        "url": "https://images-assets.nasa.gov/image/PIA26462/PIA26462~medium.jpg",
+        "width": 1280,
+        "height": 720,
+        "altText": "Ultraviolet observations made by NASA's Hubble Space Telescope in 2012 illustrate two key elements in the thin atmosphere of Jupiter's moon Europa: hydrogen and oxygen.",
+        "credit": "NASA/ESA/JPL-Caltech/SwRI",
+        "dateCreated": "2024-10-11T00:00:00Z"
+      },
+      {
+        "nasaId": "bedin1",
+        "url": "https://images-assets.nasa.gov/image/bedin1/bedin1~small.jpg",
+        "width": 640,
+        "height": 480,
+        "altText": "Hubble Accidentally Discovers a New Galaxy in Cosmic Neighborhoo",
+        "credit": "Hubble Space Telescope",
+        "dateCreated": "2019-01-31T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA22911",
+        "url": "https://images-assets.nasa.gov/image/PIA22911/PIA22911~small.jpg",
+        "width": 640,
+        "height": 360,
+        "altText": "This image of NASA's Hubble Space Telescope shows Astronaut Jeffrey Hoffman and Story Musgrave installing the Wide Field and Planetary Camera 2 (WFPC2) on the Hubble Space Telescope, during SM1 in December, 1993.",
+        "credit": "NASA",
+        "dateCreated": "2018-12-04T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA22089",
+        "url": "https://images-assets.nasa.gov/image/PIA22089/PIA22089~small.jpg",
+        "width": 640,
+        "height": 360,
+        "altText": "This artist's concept showcases both the visible and infrared visualizations of the Orion Nebula, looking down a 'valley' leading to the star cluster at far end.",
+        "credit": "NNASA/ESA, F. Summers, G. Bacon, Z. Levay, J. DePasquale, L. Frattare, M. Robberto and M. Gennaro (STScI), and R. Hurt (Caltech/IPAC)",
+        "dateCreated": "2018-01-11T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e002151",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002151/GSFC_20171208_Archive_e002151~medium.jpg",
+        "width": 1280,
+        "height": 850,
+        "altText": "Hubble Space Telescope",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC-2015-5027-014_018",
+        "url": "https://images-assets.nasa.gov/image/GSFC-2015-5027-014_018 /GSFC-2015-5027-014_018 ~medium.jpg",
+        "width": 1280,
+        "height": 989,
+        "altText": "Hubble Space Telescope Control Room Goddard Space Flight Center",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2015-01-23T00:00:00Z"
+      },
+      {
+        "nasaId": "201405050009HQ",
+        "url": "https://images-assets.nasa.gov/image/201405050009HQ/201405050009HQ~medium.jpg",
+        "width": 869,
+        "height": 1280,
+        "altText": "NASA Hubble Space Telescope (HST) Research Project Capstone Even",
+        "credit": "NASA/Joel Kowsky",
+        "dateCreated": "2014-05-05T00:00:00Z"
+      },
+      {
+        "nasaId": "201405050011HQ",
+        "url": "https://images-assets.nasa.gov/image/201405050011HQ/201405050011HQ~medium.jpg",
+        "width": 1280,
+        "height": 696,
+        "altText": "NASA Hubble Space Telescope (HST) Research Project Capstone Even",
+        "credit": "NASA/Joel Kowsky",
+        "dateCreated": "2014-05-05T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA17563",
+        "url": "https://images-assets.nasa.gov/image/PIA17563/PIA17563~medium.jpg",
+        "width": 1280,
+        "height": 1280,
+        "altText": "This image shows a composite view of the Crab nebula, an iconic supernova remnant in our Milky Way galaxy, as viewed by the Herschel Space Observatory and the Hubble Space Telescope.",
+        "credit": "ESA/Herschel/PACS/MESS Key Programme Supernova Remnant Team; NASA, ESA and Allison Loll/Jeff Hester Arizona State University",
+        "dateCreated": "2013-12-12T21:10:50Z"
+      },
+      {
+        "nasaId": "200909090008HQ",
+        "url": "https://images-assets.nasa.gov/image/200909090008HQ/200909090008HQ~medium.jpg",
+        "width": 1280,
+        "height": 917,
+        "altText": "Upgraded Hubble Space Telescope Images",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2009-09-08T00:00:00Z"
+      },
+      {
+        "nasaId": "200909090009HQ",
+        "url": "https://images-assets.nasa.gov/image/200909090009HQ/200909090009HQ~medium.jpg",
+        "width": 1280,
+        "height": 891,
+        "altText": "Upgraded Hubble Space Telescope Images",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2009-09-08T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA02122",
+        "url": "https://images-assets.nasa.gov/image/PIA02122/PIA02122~orig.jpg",
+        "width": 800,
+        "height": 350,
+        "altText": "These pictures of comet Tempel 1 were taken by NASA Hubble Space Telescope. They show the comet before and after it ran over NASA Deep Impact probe.",
+        "credit": "NASA/STScI",
+        "dateCreated": "2005-07-04T08:56:34Z"
+      },
+      {
+        "nasaId": "PIA05982",
+        "url": "https://images-assets.nasa.gov/image/PIA05982/PIA05982~medium.jpg",
+        "width": 1280,
+        "height": 663,
+        "altText": "Saturn from Far and Near Hubble Space Telescope",
+        "credit": "NASA, ESA and Erich Karkoschka University of Arizona",
+        "dateCreated": "2004-05-26T20:22:08Z"
+      },
+      {
+        "nasaId": "0400391",
+        "url": "https://images-assets.nasa.gov/image/0400391/0400391~medium.jpg",
+        "width": 1280,
+        "height": 1024,
+        "altText": "History of Hubble Space Telescope (HST)",
+        "credit": "MSFC",
+        "dateCreated": "2004-01-01T00:00:00Z"
+      },
+      {
+        "nasaId": "0400393",
+        "url": "https://images-assets.nasa.gov/image/0400393/0400393~medium.jpg",
+        "width": 1024,
+        "height": 1280,
+        "altText": "History of Hubble Space Telescope (HST)",
+        "credit": "MSFC",
+        "dateCreated": "2003-11-28T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA02963",
+        "url": "https://images-assets.nasa.gov/image/PIA02963/PIA02963~medium.jpg",
+        "width": 1262,
+        "height": 1280,
+        "altText": "A recent NASA Hubble Space Telescope view reveals Uranus surrounded by its four major rings and by 10 of its 17 known satellites.",
+        "credit": "NASA/JPL/STScI",
+        "dateCreated": "2000-08-24T19:05:05Z"
+      },
+      {
+        "nasaId": "PIA04222",
+        "url": "https://images-assets.nasa.gov/image/PIA04222/PIA04222~small.jpg",
+        "width": 512,
+        "height": 640,
+        "altText": "Resembling curling flames from a campfire, a magnificent nebula in a nearby galaxy observed by NASA Hubble Space Telescope provides new insight into the fierce birth of stars as it may have occurred in the early universe.",
+        "credit": "NASA, ESA and The Hubble Heritage Team STScI/AURA Acknowledgment: C. R. ODell Vanderbilt University and L. Bianchi Johns Hopkins University and Osservatorio Astronomico, Torinese, Italy",
+        "dateCreated": "1999-12-10T00:00:02Z"
+      },
+      {
+        "nasaId": "PIA01282",
+        "url": "https://images-assets.nasa.gov/image/PIA01282/PIA01282~orig.jpg",
+        "width": 600,
+        "height": 800,
+        "altText": "This NASA Hubble Space Telescope image of the planet Uranus reveals the planet rings and bright clouds and a high altitude haze above the planet south pole.",
+        "credit": "NASA/JPL/STScI",
+        "dateCreated": "1998-08-02T11:09:39Z"
+      },
+      {
+        "nasaId": "PIA01281",
+        "url": "https://images-assets.nasa.gov/image/PIA01281/PIA01281~orig.jpg",
+        "width": 490,
+        "height": 512,
+        "altText": "This NASA Hubble Space Telescope image of the planet Uranus reveals the planet rings, at least five of the inner moons, and bright clouds in the planet southern hemisphere.",
+        "credit": "NASA/JPL/STScI",
+        "dateCreated": "1998-08-02T11:09:38Z"
+      },
+      {
+        "nasaId": "PIA01280",
+        "url": "https://images-assets.nasa.gov/image/PIA01280/PIA01280~orig.jpg",
+        "width": 450,
+        "height": 293,
+        "altText": "NASA Hubble Space Telescope peered deep into Uranus atmosphere to see clear and hazy layers created by a mixture of gases. Using infrared filters, Hubble captured detailed features of three layers of Uranus atmosphere.",
+        "credit": "NASA/JPL/STScI",
+        "dateCreated": "1998-08-02T11:09:34Z"
+      },
+      {
+        "nasaId": "PIA01279",
+        "url": "https://images-assets.nasa.gov/image/PIA01279/PIA01279~small.jpg",
+        "width": 640,
+        "height": 512,
+        "altText": "Taken in 1997, NASA Hubble Space Telescope, using visible light, detected clouds in the northern hemisphere of Uranus.",
+        "credit": "NASA/JPL/STScI",
+        "dateCreated": "1998-08-02T11:09:08Z"
+      },
+      {
+        "nasaId": "PIA01267",
+        "url": "https://images-assets.nasa.gov/image/PIA01267/PIA01267~orig.jpg",
+        "width": 800,
+        "height": 600,
+        "altText": "Hubble Space Telescope Resolves Volcanoes on Io",
+        "credit": "JPL/NASA/STScI",
+        "dateCreated": "1998-05-02T16:52:23Z"
+      }
+    ],
+    "james-webb": [
+      {
+        "nasaId": "PIA26702",
+        "url": "https://images-assets.nasa.gov/image/PIA26702/PIA26702~medium.jpg",
+        "width": 1149,
+        "height": 1280,
+        "altText": "Webb Data Reveals Dark Matter",
+        "credit": "NASA/STScI/J. DePasquale/A. Pagan",
+        "dateCreated": "2026-01-26T00:00:00Z"
+      },
+      {
+        "nasaId": "PIA26703",
+        "url": "https://images-assets.nasa.gov/image/PIA26703/PIA26703~medium.jpg",
+        "width": 1280,
+        "height": 720,
+        "altText": "Dark Matter Revealed in Webb, Hubble Observations",
+        "credit": "NASA/STScI/A. Pagan",
+        "dateCreated": "2026-01-26T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202206290023",
+        "url": "https://images-assets.nasa.gov/image/NHQ202206290023/NHQ202206290023~medium.jpg",
+        "width": 1280,
+        "height": 906,
+        "altText": "James Webb Space Telescope Briefing",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2022-06-29T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202206290025",
+        "url": "https://images-assets.nasa.gov/image/NHQ202206290025/NHQ202206290025~medium.jpg",
+        "width": 1280,
+        "height": 1223,
+        "altText": "James Webb Space Telescope Briefing",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2022-06-29T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202112250019",
+        "url": "https://images-assets.nasa.gov/image/NHQ202112250019/NHQ202112250019~medium.jpg",
+        "width": 1280,
+        "height": 1233,
+        "altText": "James Webb Space Telescope Launch",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2021-12-25T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202112250025",
+        "url": "https://images-assets.nasa.gov/image/NHQ202112250025/NHQ202112250025~medium.jpg",
+        "width": 1280,
+        "height": 1067,
+        "altText": "James Webb Space Telescope Prelaunch",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2021-12-25T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202112250029",
+        "url": "https://images-assets.nasa.gov/image/NHQ202112250029/NHQ202112250029~medium.jpg",
+        "width": 1280,
+        "height": 775,
+        "altText": "James Webb Space Telescope Launch",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2021-12-25T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202112250001",
+        "url": "https://images-assets.nasa.gov/image/NHQ202112250001/NHQ202112250001~medium.jpg",
+        "width": 1280,
+        "height": 695,
+        "altText": "James Webb Space Telescope Prelaunch",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2021-12-25T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202112230021",
+        "url": "https://images-assets.nasa.gov/image/NHQ202112230021/NHQ202112230021~medium.jpg",
+        "width": 1280,
+        "height": 744,
+        "altText": "Ariane 5 Rollout with James Webb Space Telescope",
+        "credit": "NASA/Bill Ingalls",
+        "dateCreated": "2021-12-23T00:00:00Z"
+      },
+      {
+        "nasaId": "scetransport",
+        "url": "https://images-assets.nasa.gov/image/scetransport/scetransport~medium.jpg",
+        "width": 1280,
+        "height": 958,
+        "altText": "NASA's James Webb Space Telescope",
+        "credit": "Chris Gunn",
+        "dateCreated": "2019-02-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000357",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000357/GSFC_20171208_Archive_e000357~medium.jpg",
+        "width": 1280,
+        "height": 960,
+        "altText": "James Webb Space Telescope Revealed",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000354",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000354/GSFC_20171208_Archive_e000354~small.jpg",
+        "width": 480,
+        "height": 640,
+        "altText": "James Webb Space Telescope Revealed",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000353",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000353/GSFC_20171208_Archive_e000353~medium.jpg",
+        "width": 1280,
+        "height": 960,
+        "altText": "Dr. John Mather and the James Webb Space Telescope",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000348",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000348/GSFC_20171208_Archive_e000348~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Dr. John Mather and the James Webb Space Telescope",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000119",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000119/GSFC_20171208_Archive_e000119~medium.jpg",
+        "width": 1020,
+        "height": 1280,
+        "altText": "Lights Out on the James Webb Space Telescope",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e002181",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002181/GSFC_20171208_Archive_e002181~medium.jpg",
+        "width": 1280,
+        "height": 832,
+        "altText": "James Webb Space Telescope",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000495",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000495/GSFC_20171208_Archive_e000495~medium.jpg",
+        "width": 851,
+        "height": 1279,
+        "altText": "James Webb Space Telescope Mirror Halfway Complete",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000179",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000179/GSFC_20171208_Archive_e000179~medium.jpg",
+        "width": 1280,
+        "height": 854,
+        "altText": "James Webb Space Telescope Town Hall",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000187",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000187/GSFC_20171208_Archive_e000187~medium.jpg",
+        "width": 1280,
+        "height": 568,
+        "altText": "James Webb Space Telescope Town Hall",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e001803",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001803/GSFC_20171208_Archive_e001803~small.jpg",
+        "width": 425,
+        "height": 640,
+        "altText": "James Webb Space Telescope Mirrors",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20171208_Archive_e000493",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000493/GSFC_20171208_Archive_e000493~medium.jpg",
+        "width": 1280,
+        "height": 841,
+        "altText": "James Webb Space Telescope Mirror Halfway Complete",
+        "credit": "GSFC",
+        "dateCreated": "2017-12-08T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20170331_2017-11028_037",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_037/GSFC_20170331_2017-11028_037~medium.jpg",
+        "width": 989,
+        "height": 1280,
+        "altText": "Dr. Nancy Grace Roman visits James Webb Space Telescope (JWST) a",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2017-03-31T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20170331_2017-11028_039",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_039/GSFC_20170331_2017-11028_039~medium.jpg",
+        "width": 1280,
+        "height": 989,
+        "altText": "Dr. Nancy Grace Roman visits James Webb Space Telescope (JWST) a",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2017-03-31T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20161102_2016-21507_012",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20161102_2016-21507_012/GSFC_20161102_2016-21507_012~medium.jpg",
+        "width": 1280,
+        "height": 989,
+        "altText": "James Webb Space Telescope Mirror Reveal",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2016-11-02T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20161102_2016-21507_035",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20161102_2016-21507_035/GSFC_20161102_2016-21507_035~medium.jpg",
+        "width": 1280,
+        "height": 989,
+        "altText": "James Webb Space Telescope (JWST) Town Hall -",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2016-11-02T00:00:00Z"
+      }
+    ],
+    "roman": [
+      {
+        "nasaId": "NHQ202609010029",
+        "url": "https://images-assets.nasa.gov/image/NHQ202609010029/NHQ202609010029~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Nancy Grace Roman Space Telescope Celebration",
+        "credit": "NASA/Aubrey Gemignani",
+        "dateCreated": "2026-09-01T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202609010003",
+        "url": "https://images-assets.nasa.gov/image/NHQ202609010003/NHQ202609010003~medium.jpg",
+        "width": 1280,
+        "height": 982,
+        "altText": "Nancy Grace Roman Space Telescope Celebration",
+        "credit": "NASA/Aubrey Gemignani",
+        "dateCreated": "2026-09-01T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ20260830_admin_0004",
+        "url": "https://images-assets.nasa.gov/image/NHQ20260830_admin_0004/NHQ20260830_admin_0004~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Nancy Grace Roman Space Telescope Launch",
+        "credit": "NASA/John Kraus",
+        "dateCreated": "2026-08-30T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ20260830_admin_0002",
+        "url": "https://images-assets.nasa.gov/image/NHQ20260830_admin_0002/NHQ20260830_admin_0002~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Nancy Grace Roman Space Telescope Launch",
+        "credit": "NASA/John Kraus",
+        "dateCreated": "2026-08-30T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202608290007",
+        "url": "https://images-assets.nasa.gov/image/NHQ202608290007/NHQ202608290007~medium.jpg",
+        "width": 1280,
+        "height": 920,
+        "altText": "Nancy Grace Roman Space Telescope Prelaunch",
+        "credit": "NASA/Joel Kowsky",
+        "dateCreated": "2026-08-29T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ202608290005",
+        "url": "https://images-assets.nasa.gov/image/NHQ202608290005/NHQ202608290005~medium.jpg",
+        "width": 912,
+        "height": 1280,
+        "altText": "Nancy Grace Roman Space Telescope Prelaunch",
+        "credit": "NASA/Joel Kowsky",
+        "dateCreated": "2026-08-29T00:00:00Z"
+      },
+      {
+        "nasaId": "NHQ20260829_admin_0003",
+        "url": "https://images-assets.nasa.gov/image/NHQ20260829_admin_0003/NHQ20260829_admin_0003~medium.jpg",
+        "width": 1280,
+        "height": 853,
+        "altText": "Nancy Grace Roman Space Telescope Preflight",
+        "credit": "NASA/John Kraus",
+        "dateCreated": "2026-08-29T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20170331_2017-11028_037",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_037/GSFC_20170331_2017-11028_037~medium.jpg",
+        "width": 989,
+        "height": 1280,
+        "altText": "Dr. Nancy Grace Roman visits James Webb Space Telescope (JWST) a",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2017-03-31T00:00:00Z"
+      },
+      {
+        "nasaId": "GSFC_20170331_2017-11028_039",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_039/GSFC_20170331_2017-11028_039~medium.jpg",
+        "width": 1280,
+        "height": 989,
+        "altText": "Dr. Nancy Grace Roman visits James Webb Space Telescope (JWST) a",
+        "credit": "NASA/GSFC/Bill Hrybyk",
+        "dateCreated": "2017-03-31T00:00:00Z"
+      }
+    ]
+  }
+}

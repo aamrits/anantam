@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "eclipse",
+  "source": "NASA Science",
+  "sourceUrl": "https://science.nasa.gov/eclipses/future-eclipses/",
+  "fetchedAt": "2026-12-07T17:54:29.707Z",
+  "totalRecords": 2,
+  "events": [
+    {
+      "id": "annular-2027-02-06",
+      "date": "2027-02-06",
+      "dateRaw": "Feb. 6, 2027",
+      "eclipseType": "Annular",
+      "visibility": "parts of South America and Africa, including Chile, Argentina, Uruguay, Brazil, Ivory Coast, Ghana, Togo, Benin, and Nigeria",
+      "description": "An annular solar eclipse will be visible in parts of South America and Africa, including Chile, Argentina, Uruguay, Brazil, Ivory Coast, Ghana, Togo, Benin, and Nigeria. Large areas of South America, Africa, Antarctica, the South Pacific Ocean, and South Atlantic Ocean will also experience a partial solar eclipse."
+    },
+    {
+      "id": "total-2027-08-02",
+      "date": "2027-08-02",
+      "dateRaw": "Aug. 2, 2027",
+      "eclipseType": "Total",
+      "visibility": "southern Spain, North Africa (including Morocco, Algeria, Tunisia, Libya, and Egypt), Saudi Arabia, and Yemen",
+      "description": "A total solar eclipse will be visible in southern Spain, North Africa (including Morocco, Algeria, Tunisia, Libya, and Egypt), Saudi Arabia, and Yemen. A partial eclipse will be visible in most of Europe, much of Africa, the Middle East, Southeast Asia, eastern Canada, northern Maine in the U.S., as well as the Atlantic and Indian oceans."
+    }
+  ]
+}

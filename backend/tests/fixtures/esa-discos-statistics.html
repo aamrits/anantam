@@ -1,0 +1,1055 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>
+  Space Environment Statistics · Space Debris User Portal
+</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="csrf-token" content="IjM1ZWI0NjMzMjM0OGUzYmM2OTcyNjA3YTNlNTkwMmMwZGQ5YWM1OTIi.ayWC2g.1Q97sEmPzy7p51PUy3HBOLDPn6o">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16x16.png">
+  <link rel="manifest" href="/static/site.webmanifest">
+  <link rel="mask-icon" href="/static/safari-pinned-tab.svg" color="#142755">
+  <link rel="shortcut icon" href="/static/favicon.ico">
+  <meta name="apple-mobile-web-app-title" content="SDUP">
+  <meta name="application-name" content="SDUP">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-config" content="/static/browserconfig.xml">
+  <meta name="theme-color" content="#003247">
+  
+  <link rel="stylesheet" href="/static/dist/assets/main-CyXbBSWL.css" />
+  <script type="module" src="/static/dist/assets/main-CALtRO4q.js"></script>
+<link rel="modulepreload" href="/static/dist/assets/dialog-C_HuW8e8.js" />
+  
+</head>
+<body>
+
+
+  <header class="sticky top-0 z-20 short-screen:static mb-6 border-b-3 border-light-azure bg-linear-to-r from-deep-space to-midnight py-[0.6rem] full-nav:py-0 print:hidden">
+    <div class="mx-auto w-full max-w-7xl px-4 flex flex-wrap items-center gap-x-2 full-nav:min-h-14 full-nav:items-stretch">
+      <div class="flex items-center gap-3 full-nav:self-center">
+        <img
+          src="/static/images/esa_logo_white.svg"
+          alt="ESA"
+          width="78"
+          height="30"
+          class="h-[30px] w-[78px] object-contain"
+        >
+        <div class="relative" data-menu>
+    <button
+      type="button"
+      class="border-l border-white/35 py-2 pr-2 pl-3 text-left font-display text-base/[1.4] font-bold text-white focus-visible:-outline-offset-5 focus-visible:outline-white sm:text-[1.45rem]/[1.4]"
+      aria-expanded="false"
+      aria-controls="brand-menu"
+    >Space Debris User Portal <i class="fas fa-caret-down ml-1 text-sm" aria-hidden="true"></i></button>
+    <ul id="brand-menu" class="absolute top-full z-50 mt-1 max-h-[calc(100vh-5rem)] min-w-40 list-none overflow-y-auto border border-steel-200 bg-white py-2 pl-0 shadow-md left-0" hidden>
+      
+        <li><a href="https://discosweb.esoc.esa.int" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">DISCOSweb</a></li>
+      
+        <li><a href="https://fragmentation.esoc.esa.int" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">Fragmentation Database</a></li>
+      
+        <li><a href="https://reentry.esoc.esa.int" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">Re-entry Predictions</a></li>
+      
+        <li><a href="https://debris-forum.sdo.esoc.esa.int" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">Space Debris Forum</a></li>
+      
+        <li><a href="https://account.sdo.esoc.esa.int" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">User Account</a></li>
+      
+        <li><a href="https://www.esa.int/debris" class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1">Space Debris @ ESA</a></li>
+      
+    </ul>
+  </div>
+      </div>
+      <button
+        type="button"
+        class="ml-auto border border-white/40 px-3 py-2 text-white focus-visible:-outline-offset-5 focus-visible:outline-white full-nav:hidden"
+        aria-expanded="false"
+        aria-controls="nav-collapse"
+        data-nav-toggle
+      >
+        <i class="fas fa-bars" aria-hidden="true"></i>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      
+      <nav
+        aria-label="Main"
+        id="nav-collapse"
+        class="w-full collapsed-nav:not-data-open:hidden full-nav:flex full-nav:w-auto full-nav:flex-1 full-nav:items-stretch"
+      >
+        <ul class="m-0 flex list-none flex-col p-0 full-nav:flex-1 full-nav:flex-row full-nav:items-stretch">
+          <li class="flex"><a href="/" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full" >Home</a></li>
+          <li class="relative full-nav:flex" data-menu>
+    <button
+      type="button"
+      class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full"
+      
+      aria-expanded="false"
+      aria-controls="tools-menu"
+      
+    >Tools <i class="fas fa-caret-down ml-1 text-sm" aria-hidden="true"></i></button>
+    <ul id="tools-menu" class="absolute top-full z-50 mt-1 max-h-[calc(100vh-5rem)] min-w-40 list-none overflow-y-auto border border-steel-200 bg-white py-2 pl-0 shadow-md left-0" hidden>
+      
+            <li>
+    <a
+      href="/drama/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >DRAMA</a>
+  </li>
+            <li>
+    <a
+      href="/master/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >MASTER</a>
+  </li>
+            <li>
+    <a
+      href="/oriundo/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >ORIUNDO</a>
+  </li>
+            <li>
+    <a
+      href="/proof/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >PROOF</a>
+  </li>
+            <li>
+    <a
+      href="/solmag/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >SOLMAG</a>
+  </li>
+            <li>
+    <a
+      href="/iota/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >iOTA</a>
+  </li>
+            
+              <li>
+    <a
+      href="/lca/"
+      class="block px-6 py-1 whitespace-nowrap text-night no-underline hover:bg-steel-100 hover:text-deep-space hover:no-underline focus-visible:bg-steel-100 focus-visible:-outline-offset-2 pointer-coarse:flex pointer-coarse:min-h-[44px] pointer-coarse:items-center pointer-coarse:gap-1 aria-[current]:font-semibold aria-[current]:text-deep-space aria-[current]:shadow-[inset_3px_0_0_var(--color-trusty-azure)]"
+      
+      
+    >LCA Database</a>
+  </li>
+            
+          
+    </ul>
+  </li>
+          <li class="flex"><a href="/documents/" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full" >Documents</a></li>
+          <li class="flex"><a href="/discosweb/statistics/" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full" aria-current="page">Space Environment Statistics</a></li>
+          <li class="flex"><a href="/contact" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full" >Contact Us</a></li>
+        </ul>
+        <ul class="m-0 flex list-none flex-col p-0 full-nav:flex-none full-nav:flex-row full-nav:items-stretch">
+          
+            <li class="flex"><a href="/register" id="nav-register" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full">
+              <i class="fas fa-user-plus" aria-hidden="true"></i> Register
+            </a></li>
+            <li class="flex"><a href="/login" id="nav-sign-in" class="block px-2 py-2 text-left font-display text-[0.95rem] text-white/82 no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white aria-[current]:text-white collapsed-nav:aria-[current]:not-aria-expanded:shadow-[inset_3px_0_0_var(--color-light-azure)] full-nav:flex full-nav:items-center full-nav:gap-[0.3rem] full-nav:whitespace-nowrap full-nav:aria-[current]:shadow-[inset_0_-3px_0_var(--color-light-azure)] tracking-[0.05em] uppercase w-full">
+              <i class="fas fa-sign-in-alt" aria-hidden="true"></i> Sign in
+            </a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="mx-auto w-full max-w-7xl px-4 mb-20 flow-root">
+    
+    
+  <div class="mx-auto max-w-5xl">
+    
+  
+
+    <div class="mb-4">
+    <h1>Space Environment Statistics</h1>
+  </div>
+    
+<h2>Environment Report</h2>
+<p>
+  The latest Space Debris Environment Report issued by ESA's Space Debris
+  Office is available <a href="https://www.sdo.esoc.esa.int/environment_report/">here</a>.
+  The tenth edition has been released on 01/05/2026, with updates related to future environment evolution,
+  on-ground re-entry casualty risk, and the new February 2026 MASTER population released on 08/09/2026.
+</p>
+<h2>Environment Statistics</h2>
+<p><em>Last update: 17 November 2026</em></p>
+<h3>Space debris by the numbers</h3>
+<dl class="text-center [&_dd]:font-bold [&_dt]:mt-3 [&_dt]:font-normal">
+  <dt>Number of rocket launches since the start of the space age in 1957</dt>
+  <dd>About 7420 (excluding failures)</dd>
+  <dt>Number of satellites these rocket launches have placed into Earth orbit</dt>
+  <dd>About 28840</dd>
+  <dt>Number of these still in space</dt>
+  <dd>About 19770</dd>
+  <dt>Number of these still functioning</dt>
+  <dd>About 15700</dd>
+  <dt>
+    Number of space objects regularly tracked by Space Surveillance Networks and
+    maintained in their catalogue
+  </dt>
+  <dd>About 47620</dd>
+  <dt>
+    Estimated number of break-ups, explosions, collisions, or anomalous events
+    resulting in fragmentation
+  </dt>
+  <dd>More than 660</dd>
+  <dt>Total mass of all space objects in Earth orbit</dt>
+  <dd>More than 17600 tonnes</dd>
+  <dt>
+    Not all objects are tracked and catalogued. The number of objects
+    estimated based on statistical models to be in orbit
+    (<a href="/master/">MASTER-8</a>, reference population 02/2026)
+  </dt>
+  <dd>
+    68450 space objects greater than 10 cm (including approx. 11300 active payloads)<br/>
+    1.5 million space debris objects from greater than 1 cm to 10 cm<br/>
+    230 million space debris objects from greater than 1 mm to 1 cm
+  </dd>
+</dl>
+
+<h3>Extended statistics</h3>
+<p>Here we would like to briefly address and summarise some facts on the space
+environment. This environment is understood to contain all artificial objects,
+including fragments and elements thereof, which currently, or previously did,
+reside in an Earth bound orbit. Of specific interest is <em>space debris</em>, defined as
+all artificial objects including fragments and elements thereof, in Earth orbit or
+reentering the atmosphere, that are non functional (<a href="https://iadc-home.org/documents_public/file_down/id/5249">IADC definition</a>).
+Objects in the space environment can be categorised in two broad categories: The
+ones which can be traced back to a launch event and for which the nature can be
+identified, and the ones for which this is not (yet) possible. The later ones
+will be identified as <em>Unidentified</em> (UI), whereas the former can be further
+categorised in:</p>
+<ul>
+<li><em>Payloads</em> (PL), space object designed to perform specific function in space
+excluding launch functionality. This includes operational satellites as well
+as calibration objects.</li>
+<li><em>Payload mission related objects</em> (PM), space objects released as space debris
+which served a purpose for the function of a payload. Common examples include
+covers for optical instruments or astronaut tools.</li>
+<li><em>Payload fragmentation debris</em> (PF), space objects fragmented or
+unintentionally released from a payload as space debris for which their
+genesis can be traced back to a unique event. This class includes objects
+created when a payload explodes or when it collides with another object.</li>
+<li><em>Payload debris</em> (PD), space objects fragmented or unintentionally released
+from a payload as space debris for which the genesis is unclear but orbital or
+physical properties enable a correlation with a source.</li>
+<li><em>Rocket body</em> (RB), space object designed to perform launch related
+functionality; This includes the various orbital stages of launch vehicles,
+but not payloads which release smaller payloads themselves.</li>
+<li><em>Rocket mission related objects</em> (RM), space objects intentionally released as
+space debris which served a purpose for the function of a rocket body. Common
+examples include shrouds and engines.</li>
+<li><em>Rocket fragmentation debris</em> (RF), space objects fragmented or
+unintentionally released from a rocket body as space debris for which their
+genesis can be traced back to a unique event. This class includes objects
+created when a launch vehicle explodes.</li>
+<li><em>Rocket debris</em> (RD), space objects fragmented or unintentionally released
+from a rocket body as space debris for which the genesis is unclear but
+orbital or physical properties enable a correlation with a source.</li>
+</ul>
+<p>The taxonomy of objects in the space environment can be done based on type as
+before, but also via the orbital regime in which they reside. A catalogued
+object will refer to an object whose orbital elements are maintained for
+prolonged periods of time in a catalogue created by a space surveillance system.
+An asserted object will refer to an object which has not been reported by a
+space surveillance system but is known to exist in the space environment by
+design. Asserted objects include for example rocket bodies which perform a
+re-entry burn after inserting a payload into orbit prior to consistent detection
+or tracking by a space surveillance system. As such catalogued and asserted
+objects are not mutually exclusive and neither one is strictly contained within
+the other. Catalogued and asserted objects can be categorised in terms of their
+orbital elements for a given epoch. Orbital regimes used hereafter will be
+identified based on semi-major axis, eccentricity, inclination, perigee height
+and apogee height in the table below.</p>
+<table class="data-table">
+  <caption>Orbital regime definitions</caption>
+  <thead>
+    <tr>
+      <th>Orbital regime</th>
+      <th>Description</th>
+      <th>Limits</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+        <td>GEO</td>
+        <td>Geostationary Orbit</td>
+        <td>i &lt; 25°, 35586 km &lt; h<sub>p</sub> &lt; 35986 km, 35586 km &lt; h<sub>a</sub> &lt; 35986 km</td>
+      </tr>
+      <tr>
+        <td>IGO</td>
+        <td>Inclined Geosynchronous Orbit</td>
+        <td>37948 km &lt; a &lt; 46380 km, e &lt; 0.25, 25° &lt; i &lt; 180°</td>
+      </tr>
+      <tr>
+        <td>EGO</td>
+        <td>Extended Geostationary Orbit</td>
+        <td>37948 km &lt; a &lt; 46380 km, e &lt; 0.25, i &lt; 25°</td>
+      </tr>
+      <tr>
+        <td>NSO</td>
+        <td>Navigation Satellites Orbit</td>
+        <td>50° &lt; i &lt; 70°, 18100 km &lt; h<sub>p</sub> &lt; 24300 km, 18100 km &lt; h<sub>a</sub> &lt; 24300 km</td>
+      </tr>
+      <tr>
+        <td>GTO</td>
+        <td>GEO Transfer Orbit</td>
+        <td>i &lt; 90°, h<sub>p</sub> &lt; 2000 km, 31570 km &lt; h<sub>a</sub> &lt; 40002 km</td>
+      </tr>
+      <tr>
+        <td>MEO</td>
+        <td>Medium Earth Orbit</td>
+        <td>2000 km &lt; h<sub>p</sub> &lt; 31570 km, 2000 km &lt; h<sub>a</sub> &lt; 31570 km</td>
+      </tr>
+      <tr>
+        <td>GHO</td>
+        <td>GEO-superGEO Crossing Orbits</td>
+        <td>31570 km &lt; h<sub>p</sub> &lt; 40002 km, h<sub>a</sub> &gt; 40002 km</td>
+      </tr>
+      <tr>
+        <td>LEO</td>
+        <td>Low Earth Orbit</td>
+        <td>h<sub>p</sub> &lt; 2000 km, h<sub>a</sub> &lt; 2000 km</td>
+      </tr>
+      <tr>
+        <td>HAO</td>
+        <td>High Altitude Earth Orbit</td>
+        <td>h<sub>p</sub> &gt; 40002 km, h<sub>a</sub> &gt; 40002 km</td>
+      </tr>
+      <tr>
+        <td>MGO</td>
+        <td>MEO-GEO Crossing Orbits</td>
+        <td>2000 km &lt; h<sub>p</sub> &lt; 31570 km, 31570 km &lt; h<sub>a</sub> &lt; 40002 km</td>
+      </tr>
+      <tr>
+        <td>HEO</td>
+        <td>Highly Eccentric Earth Orbit</td>
+        <td>h<sub>p</sub> &lt; 31570 km, h<sub>a</sub> &gt; 40002 km</td>
+      </tr>
+      <tr>
+        <td>LMO</td>
+        <td>LEO-MEO Crossing Orbits</td>
+        <td>h<sub>p</sub> &lt; 2000 km, 2000 km &lt; h<sub>a</sub> &lt; 31570 km</td>
+      </tr>
+      <tr>
+        <td>UFO</td>
+        <td>Undefined Orbit</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>ESO</td>
+        <td>Escape Orbits</td>
+        <td></td>
+      </tr>
+  </tbody>
+</table>
+<p>Fragmentation events are currently being categorised according to the assessed
+break-up cause:</p>
+<ul>
+<li><em>Accidental</em>: Subsystems which showed design flaws ultimately leading to
+breakups in some cases.</li>
+<li><em>Aerodynamics</em>: The break-up occurs due to interaction with the Earth's
+atmosphere, e.g. on Molniya orbits.</li>
+<li><em>Anomalous</em>: Defined as the unplanned separation, usually at low velocity, of
+one or more detectable objects from a satellite that remains essentially
+intact.</li>
+<li><em>Collision</em>: There have been four confirmed collision events between
+catalogued objects so far. Moreover, there were several events reported as
+anomalies that resulted in several fragments observed on orbits close to the
+parent satellite in addition to a momentum change for the same satellite. It
+is likely that in such cases, the satellite suffered a space debris or
+micro-meteoroid impact.</li>
+<li><em>Deliberate</em>: Satellites were deliberately destroyed in space. There were
+several reasons for doing this, e.g. to avoid disclosing the design or the
+testing of anti-satellite weaponry. Propulsion stored energy for
+non-passivated propulsion-related subsystems, e.g. fuel tanks, might trigger
+an explosion.</li>
+<li><em>Electrical</em>: Stored energy for non-passivated batteries might lead to an
+explosion, e.g. due to thermal run-away.</li>
+<li><em>Propulsion</em>: Stored energy for non-passivated propulsion-related subsystems
+might lead to an explosion, for example due to thermal stress.</li>
+<li><em>Unknown</em> for events that show fragments but additional evidence is missing
+to support any of the other categories.</li>
+</ul>
+<p>Data presented hereafter will only relate to catalogued objects, and hence next
+to the increase of the space object population by human activity show the
+increase in availability of space surveillance networks. The abbreviation OCC
+(Orbit Control Capacity) will be used to identify Payload objects which can
+alter their orbit by means of applying demonstrated impulsive or continuous
+thrust. This thus include all conventional types of space propulsion but not
+technologies exploiting natural perturbations such as drag or solar sails.
+Rocket bodies, also described as Stages are all assumed to have OCC. Human
+spaceflight (HS) related missions are analysed separately, as they tend to
+skew results in terms of mass and count affected for the space environment and
+have generally a very high reliability. These mission include manned payloads
+as well as cargo payloads, but not the rocket bodies which bring them into
+orbit.</p>
+<p>Further details and statistics are provided in <a href="https://www.sdo.esoc.esa.int/environment_report/Space_Environment_Report_latest.pdf">ESA's annual
+space environment report</a>.</p>
+<h3>Objects in Orbit</h3>
+<p>
+  <a href="/discosweb/statistics/static/allEvoTypeCnt.png">
+    <img
+      alt="Objects in orbit count over time subdivided in object classes"
+      src="/discosweb/statistics/static/allEvoTypeCnt.png"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/allEvoTypeMss.png">
+    <img
+      alt="Mass in orbit over time subdivided in object classes"
+      src="/discosweb/statistics/static/allEvoTypeMss.png"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/allEvoOrbCnt.png">
+    <img
+      alt="Objects in orbit count over time subdivided in orbit classes"
+      src="/discosweb/statistics/static/allEvoOrbCnt.png"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/allEvoOrbMss.png">
+    <img
+      alt="Mass in orbit over time subdivided in orbit classes"
+      src="/discosweb/statistics/static/allEvoOrbMss.png"
+    />
+  </a>
+</p>
+<table class="data-table">
+  <caption>Current number of orbiting objects per type and orbital regime</caption>
+  <thead>
+    <tr>
+      <th>Orbital Regime</th>
+      <th class="text-right">PL</th>
+      <th class="text-right">PF</th>
+      <th class="text-right">PD</th>
+      <th class="text-right">PM</th>
+      <th class="text-right">RB</th>
+      <th class="text-right">RF</th>
+      <th class="text-right">RD</th>
+      <th class="text-right">RM</th>
+      <th class="text-right">UI</th>
+      <th class="text-right">Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LEO</td>
+      <td class="text-right">17722</td>
+      <td class="text-right">4735</td>
+      <td class="text-right">179</td>
+      <td class="text-right">212</td>
+      <td class="text-right">990</td>
+      <td class="text-right">3518</td>
+      <td class="text-right">31</td>
+      <td class="text-right">515</td>
+      <td class="text-right">372</td>
+      <td class="text-right">28274</td>
+    </tr>
+    <tr>
+      <td>GEO</td>
+      <td class="text-right">792</td>
+      <td class="text-right">24</td>
+      <td class="text-right">3</td>
+      <td class="text-right">7</td>
+      <td class="text-right">67</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">46</td>
+      <td class="text-right">939</td>
+    </tr>
+    <tr>
+      <td>EGO</td>
+      <td class="text-right">597</td>
+      <td class="text-right">695</td>
+      <td class="text-right">20</td>
+      <td class="text-right">55</td>
+      <td class="text-right">203</td>
+      <td class="text-right">89</td>
+      <td class="text-right">2</td>
+      <td class="text-right">7</td>
+      <td class="text-right">3495</td>
+      <td class="text-right">5163</td>
+    </tr>
+    <tr>
+      <td>GTO</td>
+      <td class="text-right">48</td>
+      <td class="text-right">19</td>
+      <td class="text-right">1</td>
+      <td class="text-right">10</td>
+      <td class="text-right">214</td>
+      <td class="text-right">189</td>
+      <td class="text-right">9</td>
+      <td class="text-right">44</td>
+      <td class="text-right">750</td>
+      <td class="text-right">1284</td>
+    </tr>
+    <tr>
+      <td>NSO</td>
+      <td class="text-right">301</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">1</td>
+      <td class="text-right">104</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">2</td>
+      <td class="text-right">63</td>
+      <td class="text-right">471</td>
+    </tr>
+    <tr>
+      <td>MEO</td>
+      <td class="text-right">79</td>
+      <td class="text-right">5</td>
+      <td class="text-right">3</td>
+      <td class="text-right">50</td>
+      <td class="text-right">29</td>
+      <td class="text-right">212</td>
+      <td class="text-right">1</td>
+      <td class="text-right">3</td>
+      <td class="text-right">918</td>
+      <td class="text-right">1300</td>
+    </tr>
+    <tr>
+      <td>LMO</td>
+      <td class="text-right">83</td>
+      <td class="text-right">130</td>
+      <td class="text-right">4</td>
+      <td class="text-right">43</td>
+      <td class="text-right">267</td>
+      <td class="text-right">583</td>
+      <td class="text-right">19</td>
+      <td class="text-right">207</td>
+      <td class="text-right">973</td>
+      <td class="text-right">2309</td>
+    </tr>
+    <tr>
+      <td>MGO</td>
+      <td class="text-right">71</td>
+      <td class="text-right">59</td>
+      <td class="text-right">1</td>
+      <td class="text-right">3</td>
+      <td class="text-right">176</td>
+      <td class="text-right">2657</td>
+      <td class="text-right">4</td>
+      <td class="text-right">1</td>
+      <td class="text-right">2436</td>
+      <td class="text-right">5408</td>
+    </tr>
+    <tr>
+      <td>HEO</td>
+      <td class="text-right">40</td>
+      <td class="text-right">81</td>
+      <td class="text-right">0</td>
+      <td class="text-right">4</td>
+      <td class="text-right">57</td>
+      <td class="text-right">112</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">1904</td>
+      <td class="text-right">2198</td>
+    </tr>
+    <tr>
+      <td>Other</td>
+      <td class="text-right">42</td>
+      <td class="text-right">12</td>
+      <td class="text-right">0</td>
+      <td class="text-right">4</td>
+      <td class="text-right">3</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">0</td>
+      <td class="text-right">220</td>
+      <td class="text-right">281</td>
+    </tr>
+    <tr>
+      <td>Total</td>
+      <td class="text-right">19775</td>
+      <td class="text-right">5760</td>
+      <td class="text-right">211</td>
+      <td class="text-right">389</td>
+      <td class="text-right">2110</td>
+      <td class="text-right">7360</td>
+      <td class="text-right">66</td>
+      <td class="text-right">779</td>
+      <td class="text-right">11177</td>
+      <td class="text-right">47627</td>
+    </tr>
+  </tbody>
+</table>
+<table class="data-table">
+  <caption>Current mass (t) in orbit per object type and orbital regime</caption>
+  <thead>
+    <tr>
+      <th>Orbital Regime</th>
+      <th class="text-right">PL</th>
+      <th class="text-right">PF</th>
+      <th class="text-right">PD</th>
+      <th class="text-right">PM</th>
+      <th class="text-right">RB</th>
+      <th class="text-right">RF</th>
+      <th class="text-right">RD</th>
+      <th class="text-right">RM</th>
+      <th class="text-right">UI</th>
+      <th class="text-right">Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LEO</td>
+      <td class="text-right">8805.4</td>
+      <td class="text-right">3.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">2.5</td>
+      <td class="text-right">1644.1</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">6.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">10461.4</td>
+    </tr>
+    <tr>
+      <td>GEO</td>
+      <td class="text-right">2724.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1.0</td>
+      <td class="text-right">138.4</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">2864.3</td>
+    </tr>
+    <tr>
+      <td>EGO</td>
+      <td class="text-right">1140.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">6.7</td>
+      <td class="text-right">394.1</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1541.4</td>
+    </tr>
+    <tr>
+      <td>GTO</td>
+      <td class="text-right">93.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1.0</td>
+      <td class="text-right">462.8</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">19.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">576.7</td>
+    </tr>
+    <tr>
+      <td>NSO</td>
+      <td class="text-right">397.8</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.4</td>
+      <td class="text-right">234.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">632.8</td>
+    </tr>
+    <tr>
+      <td>MEO</td>
+      <td class="text-right">103.5</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.4</td>
+      <td class="text-right">52.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">4.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">160.9</td>
+    </tr>
+    <tr>
+      <td>LMO</td>
+      <td class="text-right">76.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">9.7</td>
+      <td class="text-right">569.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">84.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">741.3</td>
+    </tr>
+    <tr>
+      <td>MGO</td>
+      <td class="text-right">101.1</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1.9</td>
+      <td class="text-right">296.1</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">399.0</td>
+    </tr>
+    <tr>
+      <td>HEO</td>
+      <td class="text-right">63.8</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.1</td>
+      <td class="text-right">140.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">204.5</td>
+    </tr>
+    <tr>
+      <td>Other</td>
+      <td class="text-right">62.4</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.1</td>
+      <td class="text-right">8.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">70.7</td>
+    </tr>
+    <tr>
+      <td>Total</td>
+      <td class="text-right">13569.7</td>
+      <td class="text-right">3.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">23.8</td>
+      <td class="text-right">3941.5</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">114.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">17653.0</td>
+    </tr>
+  </tbody>
+</table>
+<table class="data-table">
+  <caption>
+    Current cumulative cross sectional area (m²) in orbit per object
+    type and orbital regime
+  </caption>
+  <thead>
+    <tr>
+      <th>Orbital Regime</th>
+      <th class="text-right">PL</th>
+      <th class="text-right">PF</th>
+      <th class="text-right">PD</th>
+      <th class="text-right">PM</th>
+      <th class="text-right">RB</th>
+      <th class="text-right">RF</th>
+      <th class="text-right">RD</th>
+      <th class="text-right">RM</th>
+      <th class="text-right">UI</th>
+      <th class="text-right">Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LEO</td>
+      <td class="text-right">150429.2</td>
+      <td class="text-right">23.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">25.4</td>
+      <td class="text-right">12008.6</td>
+      <td class="text-right">1.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">254.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">162741.7</td>
+    </tr>
+    <tr>
+      <td>GEO</td>
+      <td class="text-right">37256.3</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">23.6</td>
+      <td class="text-right">8.3</td>
+      <td class="text-right">1509.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">38797.1</td>
+    </tr>
+    <tr>
+      <td>EGO</td>
+      <td class="text-right">17888.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">45.7</td>
+      <td class="text-right">4508.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">9.7</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">22452.5</td>
+    </tr>
+    <tr>
+      <td>GTO</td>
+      <td class="text-right">996.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">8.8</td>
+      <td class="text-right">4877.7</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">521.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">6404.3</td>
+    </tr>
+    <tr>
+      <td>NSO</td>
+      <td class="text-right">3655.2</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.8</td>
+      <td class="text-right">2044.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">5700.1</td>
+    </tr>
+    <tr>
+      <td>MEO</td>
+      <td class="text-right">1222.4</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">11.2</td>
+      <td class="text-right">550.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">21.4</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1805.9</td>
+    </tr>
+    <tr>
+      <td>LMO</td>
+      <td class="text-right">830.1</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">31.9</td>
+      <td class="text-right">5899.5</td>
+      <td class="text-right">0.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">1430.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">8193.0</td>
+    </tr>
+    <tr>
+      <td>MGO</td>
+      <td class="text-right">988.6</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">14.7</td>
+      <td class="text-right">3241.7</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">4245.0</td>
+    </tr>
+    <tr>
+      <td>HEO</td>
+      <td class="text-right">889.5</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.4</td>
+      <td class="text-right">1392.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">2282.0</td>
+    </tr>
+    <tr>
+      <td>Other</td>
+      <td class="text-right">615.8</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.4</td>
+      <td class="text-right">39.5</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">655.6</td>
+    </tr>
+    <tr>
+      <td>Total</td>
+      <td class="text-right">214772.7</td>
+      <td class="text-right">23.0</td>
+      <td class="text-right">23.6</td>
+      <td class="text-right">147.6</td>
+      <td class="text-right">36071.0</td>
+      <td class="text-right">1.9</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">2237.4</td>
+      <td class="text-right">0.0</td>
+      <td class="text-right">253277.3</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Active Objects in LEO</h3>
+<p>
+  <a href="/discosweb/statistics/static/manact_objects.png">
+    <img
+      alt="Number of manoeuvrable and active objects as a function of perigee altitude"
+      src="/discosweb/statistics/static/manact_objects.png"style="max-width: 80%;"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/active_ratio_destination.png">
+    <img
+      alt="Ratio of active and constellation objects over the total number of catalogued objects"
+      src="/discosweb/statistics/static/active_ratio_destination.png"style="max-width: 80%;"
+    />
+  </a>
+</p>
+<h3>Re-entering Objects</h3>
+<p>
+  <a href="/discosweb/statistics/static/allREtypecount.png">
+    <img
+      alt="Reentered objects over time subdivided in object classes"
+      src="/discosweb/statistics/static/allREtypecount.png"
+    />
+  </a>
+</p>
+<h3>Fragmentations in Orbit</h3>
+<p>
+  <a href="/discosweb/statistics/static/eventCausesPerEY_abs.png">
+    <img
+      alt="Number of fragmentation events over time subdivided by fragmentation cause"
+      src="/discosweb/statistics/static/eventCausesPerEY_abs.png"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/eventCausesPerEY_nrm.png">
+    <img
+      alt="Share of fragmentation causes over time"
+      src="/discosweb/statistics/static/eventCausesPerEY_nrm.png"
+    />
+  </a>
+</p>
+<h3>Missions to LEO and GEO</h3>
+<p>
+  <a href="/discosweb/statistics/static/PLtrafficMissionLEO.png">
+    <img
+      alt="Launch traffic to LEO over time"
+      src="/discosweb/statistics/static/PLtrafficMissionLEO.png"style="max-width: 80%;"
+    />
+  </a>
+</p>
+<p>
+  <a href="/discosweb/statistics/static/PLtrafficMissionGEO.png">
+    <img
+      alt="Launch traffic to GEO over time"
+      src="/discosweb/statistics/static/PLtrafficMissionGEO.png"style="max-width: 80%;"
+    />
+  </a>
+</p>
+
+<h2>Archive</h2>
+<p>
+<ul>
+  <li>2017: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I1R2_20170427.pdf"> Space
+      Environment Report, Issue 1</a>,</li>
+  <li>2018: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I2R0_20180518.pdf"> Space
+      Environment Report, Issue 2</a>,</li>
+  <li>2019: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I3R0_20190430.pdf"> Space
+      Environment Report, Issue 3</a>,</li>
+  <li>2019: Keynote speech at AMOS by Dr. Francesca Letizia:
+    <a
+      href="https://www.sdo.esoc.esa.int/publications/ESA%20Environmental%20Report%20on%20Space%20Debris%20Mitigation_slides.pdf">slides</a>,
+    <a
+      href="https://www.sdo.esoc.esa.int/publications/ESA%20Environmental%20Report%20on%20Space%20Debris%20Mitigation.pdf">transcript</a>.
+  </li>
+  <li>2020: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I4R0_20200911.pdf"> Space
+      Environment Report, Issue 4</a>,</li>
+  <li>2021: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I5R0_20210527.pdf"> Space
+      Environment Report, Issue 5</a>,</li>
+  <li>2022: Space Capacity concept presented at the ESPI Event <a
+    href="https://espi.or.at/events/upcoming-espi-events/limited-orbital-environments-capacity-approaches-to-outer-space"
+    target="_blank">"Limited Orbital Environments: Capacity Approaches to Outer Space"</a> by Dr. Francesca Letizia:
+    <a
+      href="https://www.sdo.esoc.esa.int/publications/2022_ESPI_Capacity.pdf">slides</a>.
+  </li>
+  <li>2022: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I6R0_20220422.pdf"> Space
+      Environment Report, Issue 6</a>.</li>
+  <li>2023: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I7R1_20230912.pdf"> Space
+    Environment Report, Issue 7</a>.</li>
+  <li>2024: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I8R0_20240719.pdf"> Space
+    Environment Report, Issue 8</a>.</li>
+  <li>2025: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I9R1_20251021.pdf"> Space
+    Environment Report, Issue 9</a>.</li>
+  <li>2026: <a href="https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I10R1_20260908.pdf"> Space
+    Environment Report, Issue 10</a>.</li>
+</ul>
+</p>
+
+  </div>
+
+  </main>
+
+
+
+  <nav aria-label="Footer" class="fixed inset-x-0 bottom-0 z-10 short-screen:static bg-abyss py-2 print:hidden">
+    <div class="mx-auto w-full max-w-7xl px-4">
+      <a
+        href="/cookies"
+        class="-ml-3 inline-block px-3 py-2.5 font-display text-[0.9rem] tracking-[0.05em] text-white uppercase no-underline hover:text-white hover:no-underline focus-visible:-outline-offset-5 focus-visible:outline-white"
+      >Cookie Policy</a>
+    </div>
+  </nav>
+
+
+</body>
+</html>

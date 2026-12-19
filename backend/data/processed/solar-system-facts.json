@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "source": "NASA NSSDC Planetary Fact Sheets & NASA Science",
+  "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/planetfact.html",
+  "lastReviewed": "2026-12-08",
+  "totalRecords": 12,
+  "facts": [
+    {
+      "id": "venus-hottest-planet",
+      "bodyId": "venus",
+      "category": "atmosphere",
+      "text": "Although Mercury is closer to the Sun, Venus has a higher mean surface temperature (464 °C) because its dense carbon dioxide atmosphere traps heat via a runaway greenhouse effect.",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "venus-day-longer-than-year",
+      "bodyId": "venus",
+      "category": "orbit",
+      "text": "A solar day on Venus lasts 116.8 Earth days, and its sidereal rotation takes 243 Earth days—longer than its 224.7-day orbital year around the Sun.",
+      "source": "NASA NSSDC Planetary Fact Sheet Ratio Table",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "mercury-extreme-day",
+      "bodyId": "mercury",
+      "category": "orbit",
+      "text": "Due to a 3:2 spin-orbit resonance, one solar day on Mercury (sunrise to sunrise) lasts 175.9 Earth days—twice as long as its 88-day year.",
+      "source": "NASA NSSDC Planetary Fact Sheet Ratio Table",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "mars-phobos-direction",
+      "bodyId": "mars",
+      "category": "moons",
+      "text": "Mars's inner moon Phobos orbits faster than Mars rotates, completing an orbit in just 7.66 hours and appearing to rise in the west and set in the east.",
+      "source": "NASA Science Mars Moons",
+      "sourceUrl": "https://science.nasa.gov/mars/moons/phobos/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "jupiter-fastest-spin",
+      "bodyId": "jupiter",
+      "category": "orbit",
+      "text": "Jupiter is the largest planet in the Solar System (11.21 times Earth's diameter) yet has the shortest day of any planet, spinning once every 9.9 hours.",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "saturn-density-and-moons",
+      "bodyId": "saturn",
+      "category": "moons",
+      "text": "Saturn has the lowest mean density of any planet (687 kg/m³—less than liquid water) and hosts the most confirmed moons in the Solar System (274 as of 2026).",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "uranus-sideways-tilt",
+      "bodyId": "uranus",
+      "category": "orbit",
+      "text": "Uranus has an axial tilt of 97.8 degrees, causing it to roll nearly sideways along its orbit and experience 42-year-long polar summers and winters.",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "neptune-math-discovery",
+      "bodyId": "neptune",
+      "category": "history",
+      "text": "Neptune was the first planet found through mathematical prediction rather than empirical sky surveys, after astronomers noticed gravitational perturbations in Uranus's orbit.",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "titan-larger-than-mercury",
+      "bodyId": "titan",
+      "category": "scale",
+      "text": "Saturn's moon Titan (5,150 km diameter) is larger than the planet Mercury (4,879 km) and is the only moon known to have a dense atmosphere and stable surface liquids.",
+      "source": "NASA Science Saturn Moons",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/titan/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "pluto-smaller-than-moon",
+      "bodyId": "pluto",
+      "category": "scale",
+      "text": "Pluto has a diameter of 2,376 km—smaller than Earth's Moon (3,475 km)—yet hosts five moons of its own.",
+      "source": "NASA NSSDC Planetary Fact Sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "solar-system-sun-mass",
+      "bodyId": null,
+      "category": "scale",
+      "text": "The Sun contains roughly 99.86% of all known mass in the Solar System, with Jupiter accounting for most of the remaining planetary mass.",
+      "source": "NASA Science Solar System",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "lastReviewed": "2026-12-08"
+    },
+    {
+      "id": "solar-system-au-definition",
+      "bodyId": null,
+      "category": "orbit",
+      "text": "One Astronomical Unit (1 AU, ~149.6 million km) is the mean distance from Earth to the Sun; Neptune orbits over 30 times farther out at 30.18 AU.",
+      "source": "NASA NSSDC Planetary Fact Sheet Ratio Table",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html",
+      "lastReviewed": "2026-12-08"
+    }
+  ]
+}

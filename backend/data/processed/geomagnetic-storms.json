@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "type": "geomagnetic-storm",
+  "source": "NOAA Space Weather Prediction Center",
+  "sourceUrl": "https://www.spaceweather.gov/products/3-day-forecast",
+  "feedUrl": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
+  "issuedAt": "2026 Dec 07 1230 UTC",
+  "fetchedAt": "2026-12-07T17:54:27.652Z",
+  "maxObservedKp": 3,
+  "maxExpectedKp": 3.67,
+  "stormSeverity": "none",
+  "rationale": "No G1 (Minor) or greater geomagnetic storms are expected. No significant transient or recurrent solar wind features are forecast.",
+  "forecastDays": [
+    {
+      "dateLabel": "Dec 07",
+      "maxKp": 3
+    },
+    {
+      "dateLabel": "Dec 08",
+      "maxKp": 2.67
+    },
+    {
+      "dateLabel": "Dec 09",
+      "maxKp": 3.67
+    }
+  ]
+}

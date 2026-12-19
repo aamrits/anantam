@@ -1,0 +1,122 @@
+{
+  "collection": {
+    "version": "1.1",
+    "items": [
+      {
+        "data": [
+          {
+            "nasa_id": "IMG_NEW_01",
+            "title": "Hubble Captures Spiral Galaxy",
+            "description": "A sharp new view of a spiral galaxy captured by Hubble.",
+            "description_508": "Spiral galaxy glowing blue and gold against deep space.",
+            "secondary_creator": "NASA/ESA/STScI",
+            "center": "STScI (Hubble)",
+            "date_created": "2026-11-10T12:00:00Z",
+            "media_type": "image"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/IMG_NEW_01/IMG_NEW_01~orig.jpg",
+            "rel": "canonical",
+            "render": "image",
+            "width": 3000,
+            "height": 2000
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/IMG_NEW_01/IMG_NEW_01~medium.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1280,
+            "height": 853
+          }
+        ]
+      },
+      {
+        "data": [
+          {
+            "nasa_id": "IMG_COPYRIGHT_02",
+            "title": "Third-Party Telescope Photo",
+            "description": "Photograph used with permission. © 2026 Example Photographer, all rights reserved.",
+            "center": "GSFC",
+            "date_created": "2026-12-01T12:00:00Z",
+            "media_type": "image"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/IMG_COPYRIGHT_02/IMG_COPYRIGHT_02~medium.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      },
+      {
+        "data": [
+          {
+            "nasa_id": "IMG_NODIMS_03",
+            "title": "Legacy Image Without Dimensions",
+            "description": "Missing width and height metadata.",
+            "center": "GSFC",
+            "date_created": "2026-10-05T12:00:00Z",
+            "media_type": "image"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/IMG_NODIMS_03/IMG_NODIMS_03~small.jpg",
+            "rel": "preview",
+            "render": "image"
+          }
+        ]
+      },
+      {
+        "data": [
+          {
+            "nasa_id": "IMG_OLD_04",
+            "title": "Hubble Deep Field",
+            "description": "Classic deep field view.",
+            "center": "STScI (Hubble)",
+            "date_created": "2025-04-24T00:00:00Z",
+            "media_type": "image"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/IMG_OLD_04/IMG_OLD_04~small.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 640,
+            "height": 640
+          }
+        ]
+      },
+      {
+        "data": [
+          {
+            "nasa_id": "VID_SKIP_05",
+            "title": "Hubble Launch Video",
+            "description": "Video clip.",
+            "center": "KSC",
+            "date_created": "2026-12-05T00:00:00Z",
+            "media_type": "video"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/video/VID_SKIP_05/VID_SKIP_05~thumb.jpg",
+            "rel": "preview",
+            "render": "image",
+            "width": 640,
+            "height": 360
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "total_hits": 5
+    }
+  }
+}

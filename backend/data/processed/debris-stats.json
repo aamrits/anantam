@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-17",
+  "source": "ESA Space Debris Office, Space Environment Statistics",
+  "sourceUrl": "https://sdup.esoc.esa.int/discosweb/statistics/",
+  "reportUrl": "https://www.esa.int/articles/esa-space-environment-report-2026",
+  "fetchedAt": "2026-12-18T19:07:26.775Z",
+  "tracked": 47620,
+  "stillInSpace": 19770,
+  "functioning": 15700,
+  "totalMassTonnes": 17600,
+  "estimated": {
+    "over10cm": 68450,
+    "from1to10cm": 1500000,
+    "from1mmTo1cm": 230000000,
+    "referenceEpoch": "2026-02"
+  }
+}

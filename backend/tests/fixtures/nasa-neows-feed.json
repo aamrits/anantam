@@ -1,0 +1,67 @@
+{
+  "element_count": 3,
+  "near_earth_objects": {
+    "2026-12-06": [
+      {
+        "name": "(2026 ZZ9)",
+        "estimated_diameter": {
+          "meters": {
+            "estimated_diameter_min": 100.2,
+            "estimated_diameter_max": 200.5
+          }
+        },
+        "is_potentially_hazardous_asteroid": false,
+        "close_approach_data": [
+          {
+            "close_approach_date": "2026-12-06",
+            "miss_distance": {
+              "lunar": "1.0"
+            }
+          }
+        ]
+      },
+      {
+        "name": "(2026 AB1)",
+        "estimated_diameter": {
+          "meters": {
+            "estimated_diameter_min": 10.0,
+            "estimated_diameter_max": 20.1
+          }
+        },
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_data": [
+          {
+            "close_approach_date": "2026-12-05",
+            "miss_distance": {
+              "lunar": "5.5"
+            }
+          },
+          {
+            "close_approach_date": "2026-12-06",
+            "miss_distance": {
+              "lunar": "0.99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "99942 Apophis (2004 MN4)",
+        "estimated_diameter": {
+          "meters": {
+            "estimated_diameter_min": 310.0,
+            "estimated_diameter_max": 370.0
+          }
+        },
+        "is_potentially_hazardous_asteroid": true,
+        "close_approach_data": [
+          {
+            "close_approach_date": "2026-12-06",
+            "miss_distance": {
+              "lunar": "12.345"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

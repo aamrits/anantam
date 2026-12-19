@@ -1,0 +1,12 @@
+{
+  "startedAt": "2026-12-06T06:05:25.172Z",
+  "completedAt": "2026-12-06T06:06:29.903Z",
+  "listingUrl": "https://www.isro.gov.in/SpacecraftMissions.html",
+  "discoveredRows": 137,
+  "uniqueDetailUrls": 129,
+  "succeededDetailUrls": 129,
+  "failedUrls": [],
+  "totalMissionsProduced": 137,
+  "datasetUpdated": true,
+  "notes": []
+}

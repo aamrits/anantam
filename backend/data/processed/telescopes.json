@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "NASA / ESA / CSA Official Mission Pages",
+  "lastReviewed": "2026-12-19",
+  "totalRecords": 3,
+  "telescopes": [
+    {
+      "id": "hubble",
+      "name": "Hubble Space Telescope",
+      "status": "operating",
+      "agency": ["NASA", "ESA"],
+      "wavelength": ["ultraviolet", "visible", "near-infrared"],
+      "launchDate": "1990-04-24",
+      "endDate": null,
+      "summary": "Orbiting above Earth's atmosphere for over three decades, Hubble delivers sharp ultraviolet, visible, and near-infrared observations across the cosmos.",
+      "majorDiscoveries": [
+        "Helped pin down the expansion rate of the universe (Hubble constant)",
+        "Captured the Hubble Deep Field revealing thousands of early galaxies",
+        "Confirmed supermassive black holes at the centers of most large galaxies",
+        "Observed the Comet Shoemaker-Levy 9 impact on Jupiter and exoplanet atmospheres"
+      ],
+      "sources": [
+        {
+          "label": "NASA Hubble Space Telescope",
+          "url": "https://science.nasa.gov/mission/hubble/"
+        },
+        {
+          "label": "ESA Hubble",
+          "url": "https://esahubble.org/"
+        }
+      ],
+      "imageSearchQuery": "Hubble Space Telescope",
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "james-webb",
+      "name": "James Webb Space Telescope",
+      "status": "operating",
+      "agency": ["NASA", "ESA", "CSA"],
+      "wavelength": ["visible", "infrared"],
+      "launchDate": "2021-12-25",
+      "endDate": null,
+      "summary": "The largest and most sensitive infrared space observatory ever flown, stationed at Sun-Earth L2 to study the early universe, star formation, and exoplanet atmospheres.",
+      "majorDiscoveries": [
+        "Detected some of the earliest and most distant galaxies formed after the Big Bang",
+        "Captured detailed atmospheric spectra of exoplanets including CO2 and water vapor",
+        "Imaged star-forming regions such as the Pillars of Creation in crisp infrared light",
+        "Revealed faint ring systems and auroras around outer Solar System giant planets"
+      ],
+      "sources": [
+        {
+          "label": "NASA James Webb Space Telescope",
+          "url": "https://science.nasa.gov/mission/webb/"
+        },
+        {
+          "label": "ESA Webb",
+          "url": "https://esawebb.org/"
+        }
+      ],
+      "imageSearchQuery": "James Webb Space Telescope",
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "roman",
+      "name": "Nancy Grace Roman Space Telescope",
+      "status": "operating",
+      "agency": ["NASA"],
+      "wavelength": ["visible", "near-infrared"],
+      "launchDate": "2026-08-30",
+      "endDate": null,
+      "summary": "Launched in August 2026 and arrived at Sun-Earth L2 in December 2026, Roman features a 300-megapixel Wide Field Instrument for cosmic surveys of dark energy, dark matter, and exoplanets. Initial test images released during commissioning.",
+      "majorDiscoveries": [
+        "Reached Sun-Earth L2 orbit on December 8, 2026 and returned its first test images (science surveys commencing post-commissioning)"
+      ],
+      "sources": [
+        {
+          "label": "NASA Nancy Grace Roman Space Telescope",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/"
+        }
+      ],
+      "imageSearchQuery": "Nancy Grace Roman Space Telescope",
+      "lastReviewed": "2026-12-19"
+    }
+  ]
+}

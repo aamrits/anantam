@@ -1,0 +1,1737 @@
+{
+  "source": "isro-launch-missions",
+  "fetchedAt": "2026-12-06T18:02:10.735Z",
+  "totalRecords": 107,
+  "launches": [
+    {
+      "id": "gslv-f18-2026-10-30",
+      "name": "GSLV-F18/NVS-03 Mission",
+      "vehicleCode": "GSLV-F18",
+      "launcherType": "GSLV",
+      "launchDate": "2026-10-30",
+      "launchDateRaw": "Oct 30, 2026",
+      "launchYear": 2026,
+      "payloads": [
+        "NVS-03"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Mission_GSLVF18.html"
+    },
+    {
+      "id": "gslv-f17-2026-09-04",
+      "name": "GSLV-F17/EOS-05 Mission",
+      "vehicleCode": "GSLV-F17",
+      "launcherType": "GSLV",
+      "launchDate": "2026-09-04",
+      "launchDateRaw": "Sept 04, 2026",
+      "launchYear": 2026,
+      "payloads": [
+        "EOS-05"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Mission_GSLVF17.html"
+    },
+    {
+      "id": "pslv-c62-2026-01-12",
+      "name": "PSLV-C62 / EOS-N1 Mission",
+      "vehicleCode": "PSLV-C62",
+      "launcherType": "PSLV",
+      "launchDate": "2026-01-12",
+      "launchDateRaw": "Jan 12, 2026",
+      "launchYear": 2026,
+      "payloads": [
+        "EOS-N1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Mission_PSLV_C62.html"
+    },
+    {
+      "id": "lvm3-m6-2025-12-24",
+      "name": "LVM3-M6 Blue Bird Block2 Mission",
+      "vehicleCode": "LVM3-M6",
+      "launcherType": "LVM3",
+      "launchDate": "2025-12-24",
+      "launchDateRaw": "Dec 24, 2025",
+      "launchYear": 2025,
+      "payloads": [
+        "Blue Bird Block 2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/LVM3_M6_BlueBird_Block2_Mission.html"
+    },
+    {
+      "id": "lvm3-m5-2025-11-02",
+      "name": "LVM3-M5/CMS-03 Mission",
+      "vehicleCode": "LVM3-M5",
+      "launcherType": "LVM3",
+      "launchDate": "2025-11-02",
+      "launchDateRaw": "Nov 02, 2025",
+      "launchYear": 2025,
+      "payloads": [
+        "CMS-03"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/LVM3_M5_CMS_03_MISSION.html"
+    },
+    {
+      "id": "gslv-f16-2025-07-30",
+      "name": "GSLV-F16/NISAR Mission",
+      "vehicleCode": "GSLV-F16",
+      "launcherType": "GSLV",
+      "launchDate": "2025-07-30",
+      "launchDateRaw": "Jul 30, 2025",
+      "launchYear": 2025,
+      "payloads": [
+        "NISAR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+      "id": "pslv-c61-2025-05-18",
+      "name": "PSLV-C61/EOS-09 Mission",
+      "vehicleCode": "PSLV-C61",
+      "launcherType": "PSLV",
+      "launchDate": "2025-05-18",
+      "launchDateRaw": "May 18, 2025",
+      "launchYear": 2025,
+      "payloads": [
+        "EOS-09"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Not accomplished",
+      "sourceUrl": "https://www.isro.gov.in/Mission_PSLV_C61_EOS_09.html"
+    },
+    {
+      "id": "gslv-f15-2025-01-29",
+      "name": "GSLV-F15/NVS-02 MISSION",
+      "vehicleCode": "GSLV-F15",
+      "launcherType": "GSLV",
+      "launchDate": "2025-01-29",
+      "launchDateRaw": "Jan 29, 2025",
+      "launchYear": 2025,
+      "payloads": [
+        "NVS-02"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/GSLV-F15_NVS-02_Mission.html"
+    },
+    {
+      "id": "pslv-c60-2024-12-30",
+      "name": "PSLV-C60/SPADEX Mission",
+      "vehicleCode": "PSLV-C60",
+      "launcherType": "PSLV",
+      "launchDate": "2024-12-30",
+      "launchDateRaw": "Dec 30, 2024",
+      "launchYear": 2024,
+      "payloads": [
+        "SPADEX-A",
+        "SPADEX-B",
+        "POEM-4"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SpaDeX.html"
+    },
+    {
+      "id": "pslv-c59-2024-12-05",
+      "name": "PSLV-C59/Proba-3 Mission",
+      "vehicleCode": "PSLV-C59",
+      "launcherType": "PSLV",
+      "launchDate": "2024-12-05",
+      "launchDateRaw": "Dec 05, 2024",
+      "launchYear": 2024,
+      "payloads": [
+        "Proba-3"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/PSLV_C59_PROBA-3_Mission.html"
+    },
+    {
+      "id": "sslv-d3-2024-08-16",
+      "name": "SSLV-D3/EOS-08 Mission",
+      "vehicleCode": "SSLV-D3",
+      "launcherType": "SSLV",
+      "launchDate": "2024-08-16",
+      "launchDateRaw": "Aug 16, 2024",
+      "launchYear": 2024,
+      "payloads": [
+        "EOS-08"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Mission_SSLV_D3.html"
+    },
+    {
+      "id": "gslv-f14-2024-02-17",
+      "name": "GSLV-F14/INSAT-3DS Mission",
+      "vehicleCode": "GSLV-F14",
+      "launcherType": "GSLV",
+      "launchDate": "2024-02-17",
+      "launchDateRaw": "Feb 17, 2024",
+      "launchYear": 2024,
+      "payloads": [
+        "INSAT-3DS"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/GSLV-F14_INSAT-3DS_mission.html"
+    },
+    {
+      "id": "pslv-c58-2024-01-01",
+      "name": "PSLV-C58/XPoSat Mission",
+      "vehicleCode": "PSLV-C58",
+      "launcherType": "PSLV-DL",
+      "launchDate": "2024-01-01",
+      "launchDateRaw": "Jan 01, 2024",
+      "launchYear": 2024,
+      "payloads": [
+        "XPoSat"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/PSLV_C58_XPoSat_Mission.html"
+    },
+    {
+      "id": "pslv-c57-2023-09-02",
+      "name": "PSLV-C57/Aditya-L1 Mission",
+      "vehicleCode": "PSLV-C57",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2023-09-02",
+      "launchDateRaw": "Sep 02, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "Aditya-L1 payloads"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Aditya_L1.html"
+    },
+    {
+      "id": "pslv-c56-2023-07-30",
+      "name": "PSLV-C56/DS-SAR Mission",
+      "vehicleCode": "PSLV-C56",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2023-07-30",
+      "launchDateRaw": "July 30, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "DS-SAR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/PSLVC56_DS_SAR_Mission.html"
+    },
+    {
+      "id": "lvm3-m4-2023-07-14",
+      "name": "LVM3 M4 / Chandrayaan-3 Mission",
+      "vehicleCode": "LVM3 M4",
+      "launcherType": "LVM3",
+      "launchDate": "2023-07-14",
+      "launchDateRaw": "July 14, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "Chandrayaan-3"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/Chandrayaan3_Details.html"
+    },
+    {
+      "id": "gslv-f12-2023-05-29",
+      "name": "GSLV-F12/NVS-01 Mission",
+      "vehicleCode": "GSLV-F12",
+      "launcherType": "GSLV",
+      "launchDate": "2023-05-29",
+      "launchDateRaw": "May 29, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "NVS-01"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/GSLV_F12_Landingpage.html"
+    },
+    {
+      "id": "pslv-c55-2023-04-22",
+      "name": "PSLV-C55/TeLEOS-2 Mission",
+      "vehicleCode": "PSLV-C55",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2023-04-22",
+      "launchDateRaw": "Apr 22, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "TeLEOS-2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/PSLV_C55MissionLandingPage.html"
+    },
+    {
+      "id": "lvm3-m3-2023-03-26",
+      "name": "LVM3 M3 / OneWeb India-2 Mission",
+      "vehicleCode": "LVM3 M3",
+      "launcherType": "LVM3",
+      "launchDate": "2023-03-26",
+      "launchDateRaw": "Mar 26, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "OneWeb Gen-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/LVM3M3MissionLandingPage.html"
+    },
+    {
+      "id": "sslv-d2-2023-02-10",
+      "name": "SSLV-D2/EOS-07 Mission",
+      "vehicleCode": "SSLV-D2",
+      "launcherType": "SSLV",
+      "launchDate": "2023-02-10",
+      "launchDateRaw": "Feb 10, 2023",
+      "launchYear": 2023,
+      "payloads": [
+        "EOS_07"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SSLV_D2.html"
+    },
+    {
+      "id": "pslv-c54-2022-11-26",
+      "name": "PSLV-C54/EOS-06 Mission",
+      "vehicleCode": "PSLV-C54",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2022-11-26",
+      "launchDateRaw": "Nov 26, 2022",
+      "launchYear": 2022,
+      "payloads": [
+        "EOS_06"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C54.html"
+    },
+    {
+      "id": "lvm3-m2-2022-10-23",
+      "name": "LVM3 M2 / OneWeb India-1 Mission",
+      "vehicleCode": "LVM3 M2",
+      "launcherType": "LVM3",
+      "launchDate": "2022-10-23",
+      "launchDateRaw": "Oct 23, 2022",
+      "launchYear": 2022,
+      "payloads": [
+        "OneWeb Gen-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/LVM3M2MissionLandingPage.html"
+    },
+    {
+      "id": "sslv-d1-2022-08-07",
+      "name": "SSLV-D1/EOS-D2 Mission",
+      "vehicleCode": "SSLV-D1",
+      "launcherType": "SSLV",
+      "launchDate": "2022-08-07",
+      "launchDateRaw": "Aug 7, 2022",
+      "launchYear": 2022,
+      "payloads": [
+        "EOS-D2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SSLV_D1.html"
+    },
+    {
+      "id": "pslv-c53-2022-06-30",
+      "name": "PSLV-C53/DS-EO Mission",
+      "vehicleCode": "PSLV-C53",
+      "launcherType": null,
+      "launchDate": "2022-06-30",
+      "launchDateRaw": "Jun 30, 2022",
+      "launchYear": 2022,
+      "payloads": [
+        "DS-EO"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C53.html"
+    },
+    {
+      "id": "pslv-c52-2022-02-14",
+      "name": "PSLV-C52/EOS-04 Mission",
+      "vehicleCode": "PSLV-C52",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2022-02-14",
+      "launchDateRaw": "Feb 14, 2022",
+      "launchYear": 2022,
+      "payloads": [
+        "EOS-04"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C52.html"
+    },
+    {
+      "id": "gslv-f10-2021-08-12",
+      "name": "GSLV-F10 / EOS-03",
+      "vehicleCode": "GSLV-F10",
+      "launcherType": "GSLV",
+      "launchDate": "2021-08-12",
+      "launchDateRaw": "Aug 12, 2021",
+      "launchYear": 2021,
+      "payloads": [
+        "EOS-03"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/GSLV-F10_EOS-03.html"
+    },
+    {
+      "id": "pslv-c51-2021-02-28",
+      "name": "PSLV-C51/Amazonia-1",
+      "vehicleCode": "PSLV-C51",
+      "launcherType": "PSLV-DL",
+      "launchDate": "2021-02-28",
+      "launchDateRaw": "Feb 28, 2021",
+      "launchYear": 2021,
+      "payloads": [
+        "Amazonia-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C51.html"
+    },
+    {
+      "id": "pslv-c50-2020-12-17",
+      "name": "PSLV-C50/CMS-01",
+      "vehicleCode": "PSLV-C50",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2020-12-17",
+      "launchDateRaw": "Dec 17, 2020",
+      "launchYear": 2020,
+      "payloads": [
+        "CMS-01"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C50.html"
+    },
+    {
+      "id": "pslv-c49-2020-11-07",
+      "name": "PSLV-C49/EOS-01",
+      "vehicleCode": "PSLV-C49",
+      "launcherType": "PSLV-DL",
+      "launchDate": "2020-11-07",
+      "launchDateRaw": "Nov 07, 2020",
+      "launchYear": 2020,
+      "payloads": [
+        "EOS-01"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C49.html"
+    },
+    {
+      "id": "pslv-c48-2019-12-11",
+      "name": "PSLV-C48/RISAT-2BR1",
+      "vehicleCode": "PSLV-C48",
+      "launcherType": "PSLV-QL",
+      "launchDate": "2019-12-11",
+      "launchDateRaw": "Dec 11, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "RISAT-2BR1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C48_RISAT_2BR1.html"
+    },
+    {
+      "id": "pslv-c47-2019-11-27",
+      "name": "PSLV-C47 / Cartosat-3 Mission",
+      "vehicleCode": "PSLV-C47",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2019-11-27",
+      "launchDateRaw": "Nov 27, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "Cartosat-3"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C47.html"
+    },
+    {
+      "id": "gslv-mk-iii-m1-2019-07-22",
+      "name": "GSLV-Mk III - M1 / Chandrayaan-2 Mission",
+      "vehicleCode": "GSLV-Mk III - M1",
+      "launcherType": "GSLV-MK-III",
+      "launchDate": "2019-07-22",
+      "launchDateRaw": "Jul 22, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "Chandrayaan2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVMkIIIM1.html"
+    },
+    {
+      "id": "pslv-c46-mission-2019-05-22",
+      "name": "PSLV-C46 Mission /RISAT-2B",
+      "vehicleCode": "PSLV-C46 Mission",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2019-05-22",
+      "launchDateRaw": "May 22, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "RISAT-2B"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C46.html"
+    },
+    {
+      "id": "pslv-c45-2019-04-01",
+      "name": "PSLV-C45/EMISAT MISSION",
+      "vehicleCode": "PSLV-C45",
+      "launcherType": "PSLV-QL",
+      "launchDate": "2019-04-01",
+      "launchDateRaw": "Apr 01, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "EMISAT"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C45.html"
+    },
+    {
+      "id": "pslv-c44-2019-01-24",
+      "name": "PSLV-C44 /Microsat-R",
+      "vehicleCode": "PSLV-C44",
+      "launcherType": "PSLV-DL",
+      "launchDate": "2019-01-24",
+      "launchDateRaw": "Jan 24, 2019",
+      "launchYear": 2019,
+      "payloads": [
+        "Microsat-R"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C44.html"
+    },
+    {
+      "id": "gslv-f11-2018-12-19",
+      "name": "GSLV-F11 / GSAT-7A Mission",
+      "vehicleCode": "GSLV-F11",
+      "launcherType": "GSLV",
+      "launchDate": "2018-12-19",
+      "launchDateRaw": "Dec 19, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "GSAT-7A"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVF11.html"
+    },
+    {
+      "id": "pslv-c43-2018-11-29",
+      "name": "PSLV-C43 / HysIS Mission",
+      "vehicleCode": "PSLV-C43",
+      "launcherType": "PSLV",
+      "launchDate": "2018-11-29",
+      "launchDateRaw": "Nov 29, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "HysIS"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C43.html"
+    },
+    {
+      "id": "gslv-mk-iii-d2-2018-11-14",
+      "name": "GSLV Mk III-D2 / GSAT-29 Mission",
+      "vehicleCode": "GSLV Mk III-D2",
+      "launcherType": "GSLV-MK-III",
+      "launchDate": "2018-11-14",
+      "launchDateRaw": "Nov 14, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "GSAT-29"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVMkIIID2.html"
+    },
+    {
+      "id": "pslv-c42-mission-2018-09-16",
+      "name": "PSLV-C42 Mission /NOVASAR",
+      "vehicleCode": "PSLV-C42 Mission",
+      "launcherType": "PSLV",
+      "launchDate": "2018-09-16",
+      "launchDateRaw": "Sep 16, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "NOVASAR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C42.html"
+    },
+    {
+      "id": "pat-crew-escape-system-2018-07-05",
+      "name": "PAT:CREW ESCAPE SYSTEM",
+      "vehicleCode": "PAT:CREW ESCAPE SYSTEM",
+      "launcherType": null,
+      "launchDate": "2018-07-05",
+      "launchDateRaw": "Jul 05, 2018",
+      "launchYear": 2018,
+      "payloads": [],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/CrewEscapeSystem.html"
+    },
+    {
+      "id": "pslv-c41-2018-04-12",
+      "name": "PSLV-C41/IRNSS-1I",
+      "vehicleCode": "PSLV-C41",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2018-04-12",
+      "launchDateRaw": "Apr 12, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "IRNSS-1I"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C41.html"
+    },
+    {
+      "id": "gslv-f08-2018-03-29",
+      "name": "GSLV-F08/GSAT-6A Mission",
+      "vehicleCode": "GSLV-F08",
+      "launcherType": "GSLV",
+      "launchDate": "2018-03-29",
+      "launchDateRaw": "Mar 29, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "GSAT-6A"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVF08.html"
+    },
+    {
+      "id": "pslv-c40-2018-01-12",
+      "name": "PSLV-C40/Cartosat-2 Series Satellite Mission",
+      "vehicleCode": "PSLV-C40",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2018-01-12",
+      "launchDateRaw": "Jan 12, 2018",
+      "launchYear": 2018,
+      "payloads": [
+        "Cartosat-2",
+        "Series",
+        "Satellite"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C40.html"
+    },
+    {
+      "id": "pslv-c39-2017-08-31",
+      "name": "PSLV-C39/IRNSS-1H Mission",
+      "vehicleCode": "PSLV-C39",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2017-08-31",
+      "launchDateRaw": "Aug 31, 2017",
+      "launchYear": 2017,
+      "payloads": [
+        "IRNSS-1H"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C39IRNSS_1H.html"
+    },
+    {
+      "id": "pslv-c38-2017-06-23",
+      "name": "PSLV-C38 / Cartosat-2 Series Satellite",
+      "vehicleCode": "PSLV-C38",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2017-06-23",
+      "launchDateRaw": "Jun 23, 2017",
+      "launchYear": 2017,
+      "payloads": [
+        "Cartosat-2",
+        "Series",
+        "Satellite"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C38.html"
+    },
+    {
+      "id": "gslv-mk-iii-d1-2017-06-05",
+      "name": "GSLV Mk III-D1/GSAT-19 Mission",
+      "vehicleCode": "GSLV Mk III-D1",
+      "launcherType": "GSLV-MK-III",
+      "launchDate": "2017-06-05",
+      "launchDateRaw": "Jun 05, 2017",
+      "launchYear": 2017,
+      "payloads": [
+        "GSAT-19"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVMkIIID1.html"
+    },
+    {
+      "id": "gslv-f09-2017-05-05",
+      "name": "GSLV-F09 / GSAT-9",
+      "vehicleCode": "GSLV-F09",
+      "launcherType": "GSLV",
+      "launchDate": "2017-05-05",
+      "launchDateRaw": "May 05, 2017",
+      "launchYear": 2017,
+      "payloads": [
+        "GSAT-9"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVF09.html"
+    },
+    {
+      "id": "pslv-c37-2017-02-15",
+      "name": "PSLV-C37 / Cartosat -2 Series Satellite",
+      "vehicleCode": "PSLV-C37",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2017-02-15",
+      "launchDateRaw": "Feb 15, 2017",
+      "launchYear": 2017,
+      "payloads": [
+        "Cartosat",
+        "-2",
+        "Series",
+        "Satellite"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C37.html"
+    },
+    {
+      "id": "pslv-c36-2016-12-07",
+      "name": "PSLV-C36 / RESOURCESAT-2A",
+      "vehicleCode": "PSLV-C36",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2016-12-07",
+      "launchDateRaw": "Dec 07, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "RESOURCESAT-2A"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C36.html"
+    },
+    {
+      "id": "pslv-c35-2016-09-26",
+      "name": "PSLV-C35 / SCATSAT-1",
+      "vehicleCode": "PSLV-C35",
+      "launcherType": "PSLV",
+      "launchDate": "2016-09-26",
+      "launchDateRaw": "Sep 26, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "SCATSAT-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C35SCATSAT_1.html"
+    },
+    {
+      "id": "gslv-f05-2016-09-08",
+      "name": "GSLV-F05 / INSAT-3DR",
+      "vehicleCode": "GSLV-F05",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2016-09-08",
+      "launchDateRaw": "Sep 08, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "INSAT-3DR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_F05.html"
+    },
+    {
+      "id": "scramjet-engine-td-2016-08-28",
+      "name": "Scramjet Engine - TD",
+      "vehicleCode": "Scramjet Engine - TD",
+      "launcherType": null,
+      "launchDate": "2016-08-28",
+      "launchDateRaw": "Aug 28, 2016",
+      "launchYear": 2016,
+      "payloads": [],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/ScramjetEngine.html"
+    },
+    {
+      "id": "pslv-c34-2016-06-22",
+      "name": "PSLV-C34 / CARTOSAT-2 Series Satellite",
+      "vehicleCode": "PSLV-C34",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2016-06-22",
+      "launchDateRaw": "Jun 22, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "CARTOSAT-2 Series",
+        "Satellite"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C34.html"
+    },
+    {
+      "id": "rlv-td-hex-2016-05-23",
+      "name": "RLV-TD HEX",
+      "vehicleCode": "RLV-TD HEX",
+      "launcherType": null,
+      "launchDate": "2016-05-23",
+      "launchDateRaw": "May 23, 2016",
+      "launchYear": 2016,
+      "payloads": [],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/RLVTD.html"
+    },
+    {
+      "id": "pslv-c33-2016-04-28",
+      "name": "PSLV-C33/IRNSS-1G",
+      "vehicleCode": "PSLV-C33",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2016-04-28",
+      "launchDateRaw": "Apr 28, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "IRNSS-1G"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C33.html"
+    },
+    {
+      "id": "pslv-c32-2016-03-10",
+      "name": "PSLV-C32/IRNSS-1F",
+      "vehicleCode": "PSLV-C32",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2016-03-10",
+      "launchDateRaw": "Mar 10, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "IRNSS-1F"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C32.html"
+    },
+    {
+      "id": "pslv-c31-2016-01-20",
+      "name": "PSLV-C31/IRNSS-1E",
+      "vehicleCode": "PSLV-C31",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2016-01-20",
+      "launchDateRaw": "Jan 20, 2016",
+      "launchYear": 2016,
+      "payloads": [
+        "IRNSS-1E"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C31.html"
+    },
+    {
+      "id": "pslv-c29-2015-12-16",
+      "name": "PSLV-C29 / TeLEOS-1 Mission",
+      "vehicleCode": "PSLV-C29",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2015-12-16",
+      "launchDateRaw": "Dec 16, 2015",
+      "launchYear": 2015,
+      "payloads": [
+        "TeLEOS"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C29.html"
+    },
+    {
+      "id": "pslv-c30-2015-09-28",
+      "name": "PSLV-C30/AstroSat MISSION",
+      "vehicleCode": "PSLV-C30",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2015-09-28",
+      "launchDateRaw": "Sep 28, 2015",
+      "launchYear": 2015,
+      "payloads": [
+        "Astrosat"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C30_AstroSat.html"
+    },
+    {
+      "id": "gslv-d6-2015-08-27",
+      "name": "GSLV-D6 / GSAT-6",
+      "vehicleCode": "GSLV-D6",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2015-08-27",
+      "launchDateRaw": "Aug 27, 2015",
+      "launchYear": 2015,
+      "payloads": [
+        "GSAT-6"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVD6.html"
+    },
+    {
+      "id": "pslv-c28-2015-07-10",
+      "name": "PSLV-C28 / DMC3 Mission",
+      "vehicleCode": "PSLV-C28",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2015-07-10",
+      "launchDateRaw": "Jul 10, 2015",
+      "launchYear": 2015,
+      "payloads": [
+        "DMC3"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C28.html"
+    },
+    {
+      "id": "pslv-c27-2015-03-28",
+      "name": "PSLV-C27/IRNSS-1D",
+      "vehicleCode": "PSLV-C27",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2015-03-28",
+      "launchDateRaw": "Mar 28, 2015",
+      "launchYear": 2015,
+      "payloads": [
+        "IRNSS-1D"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C27.html"
+    },
+    {
+      "id": "lvm-3-2014-12-18",
+      "name": "LVM-3/CARE Mission",
+      "vehicleCode": "LVM-3",
+      "launcherType": "GSLV-MK-III",
+      "launchDate": "2014-12-18",
+      "launchDateRaw": "Dec 18, 2014",
+      "launchYear": 2014,
+      "payloads": [
+        "Crew",
+        "module Atmospheric Re-entry Experiment (CARE)"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVMkIIILVM3.html"
+    },
+    {
+      "id": "pslv-c26-2014-10-16",
+      "name": "PSLV-C26/IRNSS-1C",
+      "vehicleCode": "PSLV-C26",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2014-10-16",
+      "launchDateRaw": "Oct 16, 2014",
+      "launchYear": 2014,
+      "payloads": [
+        "IRNSS-1C"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C26.html"
+    },
+    {
+      "id": "pslv-c23-2014-06-30",
+      "name": "PSLV-C23 /SPOT-7",
+      "vehicleCode": "PSLV-C23",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2014-06-30",
+      "launchDateRaw": "Jun 30, 2014",
+      "launchYear": 2014,
+      "payloads": [
+        "SPOT-7"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C23.html"
+    },
+    {
+      "id": "pslv-c24-2014-04-04",
+      "name": "PSLV-C24/IRNSS-1B",
+      "vehicleCode": "PSLV-C24",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2014-04-04",
+      "launchDateRaw": "Apr 04, 2014",
+      "launchYear": 2014,
+      "payloads": [
+        "IRNSS-1B"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C24_IRNSS_1B.html"
+    },
+    {
+      "id": "gslv-d5-2014-01-05",
+      "name": "GSLV-D5/GSAT-14",
+      "vehicleCode": "GSLV-D5",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2014-01-05",
+      "launchDateRaw": "Jan 05, 2014",
+      "launchYear": 2014,
+      "payloads": [
+        "GSAT-14"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_D5GSAT_14.html"
+    },
+    {
+      "id": "pslv-c25-2013-11-05",
+      "name": "PSLV-C25 /Mars Orbiter Mission",
+      "vehicleCode": "PSLV-C25",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2013-11-05",
+      "launchDateRaw": "Nov 05, 2013",
+      "launchYear": 2013,
+      "payloads": [
+        "Mars",
+        "Orbiter",
+        "Mission Spacecraft"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C25.html"
+    },
+    {
+      "id": "pslv-c22-2013-07-01",
+      "name": "PSLV-C22/IRNSS-1A",
+      "vehicleCode": "PSLV-C22",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2013-07-01",
+      "launchDateRaw": "Jul 01, 2013",
+      "launchYear": 2013,
+      "payloads": [
+        "IRNSS-1A"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C22.html"
+    },
+    {
+      "id": "pslv-c20-2013-02-25",
+      "name": "PSLV-C20/SARAL",
+      "vehicleCode": "PSLV-C20",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2013-02-25",
+      "launchDateRaw": "Feb 25, 2013",
+      "launchYear": 2013,
+      "payloads": [
+        "SARAL"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C20.html"
+    },
+    {
+      "id": "pslv-c21-2012-09-09",
+      "name": "PSLV-C21 /SPOT-6",
+      "vehicleCode": "PSLV-C21",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2012-09-09",
+      "launchDateRaw": "Sep 09, 2012",
+      "launchYear": 2012,
+      "payloads": [
+        "SPOT-6"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C21.html"
+    },
+    {
+      "id": "pslv-c19-2012-04-26",
+      "name": "PSLV-C19/RISAT-1",
+      "vehicleCode": "PSLV-C19",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2012-04-26",
+      "launchDateRaw": "Apr 26, 2012",
+      "launchYear": 2012,
+      "payloads": [
+        "RISAT-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C19.html"
+    },
+    {
+      "id": "pslv-c18-2011-10-12",
+      "name": "PSLV-C18/Megha-Tropiques",
+      "vehicleCode": "PSLV-C18",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2011-10-12",
+      "launchDateRaw": "Oct 12, 2011",
+      "launchYear": 2011,
+      "payloads": [
+        "Megha-Tropiques"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLVC18.html"
+    },
+    {
+      "id": "pslv-c17-2011-07-15",
+      "name": "PSLV-C17/GSAT-12",
+      "vehicleCode": "PSLV-C17",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2011-07-15",
+      "launchDateRaw": "Jul 15, 2011",
+      "launchYear": 2011,
+      "payloads": [
+        "GSAT-12"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLVC17.html"
+    },
+    {
+      "id": "pslv-c16-2011-04-20",
+      "name": "PSLV-C16/RESOURCESAT-2",
+      "vehicleCode": "PSLV-C16",
+      "launcherType": "PSLV-G",
+      "launchDate": "2011-04-20",
+      "launchDateRaw": "Apr 20, 2011",
+      "launchYear": 2011,
+      "payloads": [
+        "RESOURCESAT-2 YOUTHSAT"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLVC16.html"
+    },
+    {
+      "id": "gslv-f06-2010-12-25",
+      "name": "GSLV-F06 / GSAT-5P",
+      "vehicleCode": "GSLV-F06",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2010-12-25",
+      "launchDateRaw": "Dec 25, 2010",
+      "launchYear": 2010,
+      "payloads": [
+        "GSAT-5P"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLVF06.html"
+    },
+    {
+      "id": "pslv-c15-2010-07-12",
+      "name": "PSLV-C15/CARTOSAT-2B",
+      "vehicleCode": "PSLV-C15",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2010-07-12",
+      "launchDateRaw": "Jul 12, 2010",
+      "launchYear": 2010,
+      "payloads": [
+        "CARTOSAT-2B"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C15_CARTOSAT_2B.html"
+    },
+    {
+      "id": "gslv-d3-2010-04-15",
+      "name": "GSLV-D3 / GSAT-4",
+      "vehicleCode": "GSLV-D3",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2010-04-15",
+      "launchDateRaw": "Apr 15, 2010",
+      "launchYear": 2010,
+      "payloads": [
+        "GSAT-4"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_D3_GSAT_4.html"
+    },
+    {
+      "id": "pslv-c14-2009-09-23",
+      "name": "PSLV-C14 / OCEANSAT-2",
+      "vehicleCode": "PSLV-C14",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2009-09-23",
+      "launchDateRaw": "Sep 23, 2009",
+      "launchYear": 2009,
+      "payloads": [
+        "Oceansat-2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C14_OCEANSAT_2.html"
+    },
+    {
+      "id": "pslv-c12-2009-04-20",
+      "name": "PSLV-C12 / RISAT-2",
+      "vehicleCode": "PSLV-C12",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2009-04-20",
+      "launchDateRaw": "Apr 20, 2009",
+      "launchYear": 2009,
+      "payloads": [
+        "RISAT-2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C12_RISAT_2.html"
+    },
+    {
+      "id": "pslv-c11-2008-10-22",
+      "name": "PSLV-C11 /Chandrayaan-1",
+      "vehicleCode": "PSLV-C11",
+      "launcherType": "PSLV-XL",
+      "launchDate": "2008-10-22",
+      "launchDateRaw": "Oct 22, 2008",
+      "launchYear": 2008,
+      "payloads": [
+        "Chandrayaan-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C11.html"
+    },
+    {
+      "id": "pslv-c9-2008-04-28",
+      "name": "PSLV-C9 / CARTOSAT – 2A",
+      "vehicleCode": "PSLV-C9",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2008-04-28",
+      "launchDateRaw": "Apr 28, 2008",
+      "launchYear": 2008,
+      "payloads": [
+        "CARTOSAT –",
+        "2A IMS-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/PSLV_C9_Cartosat_2A.html"
+    },
+    {
+      "id": "pslv-c10-2008-01-21",
+      "name": "PSLV-C10 /TECSAR",
+      "vehicleCode": "PSLV-C10",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2008-01-21",
+      "launchDateRaw": "Jan 21, 2008",
+      "launchYear": 2008,
+      "payloads": [
+        "TECSAR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C10.html"
+    },
+    {
+      "id": "gslv-f04-2007-09-02",
+      "name": "GSLV-F04 / INSAT-4CR",
+      "vehicleCode": "GSLV-F04",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2007-09-02",
+      "launchDateRaw": "Sep 02, 2007",
+      "launchYear": 2007,
+      "payloads": [
+        "INSAT-4CR"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/GSLV_F04_INSAT_4CR.html"
+    },
+    {
+      "id": "pslv-c8-2007-04-23",
+      "name": "PSLV-C8 /AGILE",
+      "vehicleCode": "PSLV-C8",
+      "launcherType": "PSLV-CA",
+      "launchDate": "2007-04-23",
+      "launchDateRaw": "Apr 23, 2007",
+      "launchYear": 2007,
+      "payloads": [
+        "AGILE"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C8.html"
+    },
+    {
+      "id": "pslv-c7-2007-01-10",
+      "name": "PSLV-C7 / CARTOSAT-2 / SRE-1",
+      "vehicleCode": "PSLV-C7",
+      "launcherType": "PSLV-G",
+      "launchDate": "2007-01-10",
+      "launchDateRaw": "Jan 10, 2007",
+      "launchYear": 2007,
+      "payloads": [
+        "CARTOSAT-2 SRE-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C7_CARTOSAT_2_SRE_1.html"
+    },
+    {
+      "id": "gslv-f02-2006-07-10",
+      "name": "GSLV-F02 / INSAT-4C",
+      "vehicleCode": "GSLV-F02",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2006-07-10",
+      "launchDateRaw": "Jul 10, 2006",
+      "launchYear": 2006,
+      "payloads": [
+        "INSAT-4C"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_F02_INSAT_4C.html"
+    },
+    {
+      "id": "pslv-c6-2005-05-05",
+      "name": "PSLV-C6/CARTOSAT-1/HAMSAT",
+      "vehicleCode": "PSLV-C6",
+      "launcherType": "PSLV-G",
+      "launchDate": "2005-05-05",
+      "launchDateRaw": "May 05, 2005",
+      "launchYear": 2005,
+      "payloads": [
+        "CARTOSAT-1 HAMSAT"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C6_CARTOSAT_1_HAMSAT.html"
+    },
+    {
+      "id": "gslv-f01-2004-09-20",
+      "name": "GSLV-F01 / EDUSAT(GSAT-3)",
+      "vehicleCode": "GSLV-F01",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2004-09-20",
+      "launchDateRaw": "Sep 20, 2004",
+      "launchYear": 2004,
+      "payloads": [
+        "EDUSAT"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_F01.html"
+    },
+    {
+      "id": "pslv-c5-2003-10-17",
+      "name": "PSLV-C5 /RESOURCESAT-1",
+      "vehicleCode": "PSLV-C5",
+      "launcherType": "PSLV-G",
+      "launchDate": "2003-10-17",
+      "launchDateRaw": "Oct 17, 2003",
+      "launchYear": 2003,
+      "payloads": [
+        "IRS-P6 /",
+        "RESOURCESAT-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C5.html"
+    },
+    {
+      "id": "gslv-d2-2003-05-08",
+      "name": "GSLV-D2 / GSAT-2",
+      "vehicleCode": "GSLV-D2",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2003-05-08",
+      "launchDateRaw": "May 08, 2003",
+      "launchYear": 2003,
+      "payloads": [
+        "GSAT-2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_D2.html"
+    },
+    {
+      "id": "pslv-c4-2002-09-12",
+      "name": "PSLV-C4 /KALPANA-1",
+      "vehicleCode": "PSLV-C4",
+      "launcherType": "PSLV-G",
+      "launchDate": "2002-09-12",
+      "launchDateRaw": "Sep 12, 2002",
+      "launchYear": 2002,
+      "payloads": [
+        "KALPANA-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C4.html"
+    },
+    {
+      "id": "pslv-c3-2001-10-22",
+      "name": "PSLV-C3 / TES",
+      "vehicleCode": "PSLV-C3",
+      "launcherType": "PSLV-G",
+      "launchDate": "2001-10-22",
+      "launchDateRaw": "Oct 22, 2001",
+      "launchYear": 2001,
+      "payloads": [
+        "The",
+        "Technology",
+        "Experiment Satellite (TES)"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C3.html"
+    },
+    {
+      "id": "gslv-d1-2001-04-18",
+      "name": "GSLV-D1 / GSAT-1",
+      "vehicleCode": "GSLV-D1",
+      "launcherType": "GSLV-MK-II",
+      "launchDate": "2001-04-18",
+      "launchDateRaw": "Apr 18, 2001",
+      "launchYear": 2001,
+      "payloads": [
+        "GSAT-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_GSLV_D1.html"
+    },
+    {
+      "id": "pslv-c2-1999-05-26",
+      "name": "PSLV-C2/IRS-P4",
+      "vehicleCode": "PSLV-C2",
+      "launcherType": "PSLV-G",
+      "launchDate": "1999-05-26",
+      "launchDateRaw": "May 26, 1999",
+      "launchYear": 1999,
+      "payloads": [
+        "Oceansat(IRS-P4)"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C2.html"
+    },
+    {
+      "id": "pslv-c1-1997-09-29",
+      "name": "PSLV-C1 / IRS-1D",
+      "vehicleCode": "PSLV-C1",
+      "launcherType": "PSLV-G",
+      "launchDate": "1997-09-29",
+      "launchDateRaw": "Sep 29, 1997",
+      "launchYear": 1997,
+      "payloads": [
+        "IRS-1D"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_C1.html"
+    },
+    {
+      "id": "pslv-d3-1996-03-21",
+      "name": "PSLV-D3 / IRS-P3",
+      "vehicleCode": "PSLV-D3",
+      "launcherType": "PSLV-G",
+      "launchDate": "1996-03-21",
+      "launchDateRaw": "Mar 21, 1996",
+      "launchYear": 1996,
+      "payloads": [
+        "IRS-P3"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_D3.html"
+    },
+    {
+      "id": "pslv-d2-1994-10-15",
+      "name": "PSLV-D2 /IRS P2",
+      "vehicleCode": "PSLV-D2",
+      "launcherType": "PSLV-G",
+      "launchDate": "1994-10-15",
+      "launchDateRaw": "Oct 15, 1994",
+      "launchYear": 1994,
+      "payloads": [
+        "IRS-P2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_D2.html"
+    },
+    {
+      "id": "aslv-d4-1994-05-05",
+      "name": "ASLV-D4 /SROSS C2",
+      "vehicleCode": "ASLV-D4",
+      "launcherType": null,
+      "launchDate": "1994-05-05",
+      "launchDateRaw": "May 05, 1994",
+      "launchYear": 1994,
+      "payloads": [
+        "SROSS-C2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_ASLV_D4.html"
+    },
+    {
+      "id": "pslv-d1-1993-09-20",
+      "name": "PSLV-D1 /IRS 1E",
+      "vehicleCode": "PSLV-D1",
+      "launcherType": "PSLV-G",
+      "launchDate": "1993-09-20",
+      "launchDateRaw": "Sep 20, 1993",
+      "launchYear": 1993,
+      "payloads": [
+        "IRS 1E"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_PSLV_D1.html"
+    },
+    {
+      "id": "aslv-d3-1992-05-20",
+      "name": "ASLV-D3 /SROSS C",
+      "vehicleCode": "ASLV-D3",
+      "launcherType": null,
+      "launchDate": "1992-05-20",
+      "launchDateRaw": "May 20, 1992",
+      "launchYear": 1992,
+      "payloads": [
+        "SROSS-C"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_ASLV_D3.html"
+    },
+    {
+      "id": "aslv-d2-1988-07-13",
+      "name": "ASLV-D2 /SROSS-2",
+      "vehicleCode": "ASLV-D2",
+      "launcherType": null,
+      "launchDate": "1988-07-13",
+      "launchDateRaw": "Jul 13, 1988",
+      "launchYear": 1988,
+      "payloads": [
+        "SROSS-2"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_ASLV_D2.html"
+    },
+    {
+      "id": "aslv-d1-1987-03-24",
+      "name": "ASLV-D1 /SROSS-1",
+      "vehicleCode": "ASLV-D1",
+      "launcherType": null,
+      "launchDate": "1987-03-24",
+      "launchDateRaw": "Mar 24, 1987",
+      "launchYear": 1987,
+      "payloads": [
+        "SROSS-1"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_ASLV_D1.html"
+    },
+    {
+      "id": "slv-3-d2-1983-04-17",
+      "name": "SLV-3 D2/ RS-D2",
+      "vehicleCode": "SLV-3 D2",
+      "launcherType": null,
+      "launchDate": "1983-04-17",
+      "launchDateRaw": "Apr 17, 1983",
+      "launchYear": 1983,
+      "payloads": [
+        "Rohini",
+        "Satellite",
+        "RS-D2"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SLV_3.html"
+    },
+    {
+      "id": "slv-3-d1-1981-05-31",
+      "name": "SLV-3 D1/ RS-D1",
+      "vehicleCode": "SLV-3 D1",
+      "launcherType": null,
+      "launchDate": "1981-05-31",
+      "launchDateRaw": "May 31, 1981",
+      "launchYear": 1981,
+      "payloads": [
+        "Rohini",
+        "Satellite",
+        "RS-D1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SLV_3D1.html"
+    },
+    {
+      "id": "slv-3-e2-1980-07-18",
+      "name": "SLV-3 E2/ RS-1",
+      "vehicleCode": "SLV-3 E2",
+      "launcherType": null,
+      "launchDate": "1980-07-18",
+      "launchDateRaw": "Jul 18, 1980",
+      "launchYear": 1980,
+      "payloads": [
+        "Rohini",
+        "Satellite RS-1"
+      ],
+      "outcome": "success",
+      "outcomeSource": "no-remark",
+      "remarks": null,
+      "sourceUrl": "https://www.isro.gov.in/mission_SLV_3E2.html"
+    },
+    {
+      "id": "slv-3-e1-1979-08-10",
+      "name": "SLV-3 E1 / Rohini Technology Payload",
+      "vehicleCode": "SLV-3 E1",
+      "launcherType": null,
+      "launchDate": "1979-08-10",
+      "launchDateRaw": "Aug 10, 1979",
+      "launchYear": 1979,
+      "payloads": [
+        "Rohini Technology",
+        "Payload",
+        "(RTP)"
+      ],
+      "outcome": "failure",
+      "outcomeSource": "isro-remark",
+      "remarks": "Mission Unsuccessful",
+      "sourceUrl": "https://www.isro.gov.in/mission_SLV_3E1.html"
+    }
+  ]
+}

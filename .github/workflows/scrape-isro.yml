@@ -1,0 +1,69 @@
+name: Scrape ISRO Spacecraft Missions
+
+on:
+  schedule:
+    # Runs every Sunday at 02:15 UTC (07:45 IST), 1 hour after geomagnetic-storms
+    - cron: '15 2 * * 0'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Allow dataset replacement even if record count drops (>10%)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-isro:
+    name: Scrape & Validate ISRO Missions
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: 'backend/package-lock.json'
+
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: Run ISRO spacecraft scraper
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            npm run scrape:isro -- --force
+          else
+            npm run scrape:isro
+          fi
+
+      - name: Validate generated datasets
+        run: npm run validate:isro
+
+      - name: Run typecheck and offline unit tests
+        run: npm run typecheck && npm test
+
+      - name: Commit updated datasets if changed
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add backend/data/processed/isro-missions.json backend/data/raw/isro-ingestion-report.json
+
+          if git diff --cached --quiet; then
+            echo "No changes detected in ISRO datasets."
+            exit 0
+          fi
+
+          git commit -m "chore(data): update ISRO spacecraft missions dataset"
+          git push

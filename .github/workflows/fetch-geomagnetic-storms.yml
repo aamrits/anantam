@@ -1,0 +1,56 @@
+name: Fetch Daily NOAA Geomagnetic Storm Forecast
+
+on:
+  schedule:
+    # Runs daily at 01:15 UTC (06:45 IST), 1 hour after fetch-asteroids
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-geomagnetic-storms:
+    name: Fetch & Validate Geomagnetic Storm Forecast
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: 'backend/package-lock.json'
+
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: Fetch NOAA 3-day geomagnetic forecast
+        run: npm run fetch:geomagnetic-storms
+
+      - name: Run typecheck and offline tests
+        run: npm run typecheck && npm test
+
+      - name: Commit updated geomagnetic forecast if changed
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add backend/data/processed/geomagnetic-storms.json
+
+          if git diff --cached --quiet; then
+            echo "No changes detected in geomagnetic-storms.json."
+            exit 0
+          fi
+
+          git commit -m "chore(data): update daily geomagnetic storm forecast"
+          git pull --rebase
+          git push

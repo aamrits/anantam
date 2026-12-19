@@ -1,0 +1,58 @@
+name: Fetch Daily NASA Asteroids
+
+on:
+  schedule:
+    # Runs daily at 00:15 UTC (05:45 IST) to avoid exact-midnight cron congestion
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-asteroids:
+    name: Fetch & Validate NASA NeoWs Feed
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: 'backend/package-lock.json'
+
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: Fetch today's NASA NeoWs asteroids
+        env:
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+        run: npm run fetch:asteroids
+
+      - name: Run typecheck and offline tests
+        run: npm run typecheck && npm test
+
+      - name: Commit updated asteroids report if changed
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add backend/data/processed/asteroids-report.json
+
+          if git diff --cached --quiet; then
+            echo "No changes detected in asteroids-report.json."
+            exit 0
+          fi
+
+          git commit -m "chore(data): update daily NASA asteroids report"
+          git pull --rebase
+          git push
