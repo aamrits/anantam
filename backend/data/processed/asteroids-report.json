@@ -2,43 +2,43 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T18:28:24.538Z",
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T04:56:57.556Z",
   "summary": {
     "count": 4,
     "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2017 VZ13",
-      "distanceLunar": 104.59
+      "name": "2017 BW",
+      "distanceLunar": 78.56
     }
   },
   "asteroids": [
     {
-      "name": "2017 VZ13",
-      "diameterM": 11.3,
-      "distanceLunar": 104.59,
+      "name": "2017 BW",
+      "diameterM": 86.2,
+      "distanceLunar": 78.56,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2011 QE38",
-      "diameterM": 156.2,
-      "distanceLunar": 104.96,
+      "name": "2014 YT15",
+      "diameterM": 15.6,
+      "distanceLunar": 83.31,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2014 WZ200",
-      "diameterM": 83.5,
-      "distanceLunar": 107.33,
+      "name": "2019 KA3",
+      "diameterM": 10.9,
+      "distanceLunar": 83.7,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2013 XF4",
-      "diameterM": 27.1,
-      "distanceLunar": 123.78,
+      "name": "2014 GS1",
+      "diameterM": 19.7,
+      "distanceLunar": 166.87,
       "hazardous": false,
       "vsMoon": "farther"
     }
