@@ -1,6 +1,6 @@
 {
   "source": "isro-spacecraft-missions",
-  "fetchedAt": "2026-12-06T06:06:29.879Z",
+  "fetchedAt": "2026-12-20T08:14:04.904Z",
   "totalRecords": 137,
   "missions": [
     {
@@ -32,7 +32,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation Experimental",
-        "Mission": "Experimental Remote Sensing",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized (spin axis controlled)",
         "Orbital Life": "About 10 years ( Re-entered in 1989 )"
@@ -74,7 +73,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Experimental",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized",
         "Orbital life": "Nine days"
@@ -111,7 +109,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation Experimental",
-        "Mission": "Experimental Remote Sensing",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized (spin axis controlled)",
         "Orbital Life": "About 10 years ( Re-entered in 1991 )"
@@ -154,7 +151,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Experimental",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized",
         "Orbital life": "Seven years (Re-entered on April 19, 1990)"
@@ -221,7 +217,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band, X-band and VHF(commanding only)",
         "Stabilization": "Three axis body stabilized (zero momentum) with 4 Reactions Wheels, Magnetic torquers",
         "RCS": "Monopropellant Hydrazine based with sixteen 1 Newton thrusters",
@@ -291,7 +286,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band, X-band and VHF (commanding only)",
         "Stabilization": "Three axis body stabilized (zero momentum) with 4 Reactions Wheels, Magnetic torquers",
         "RCS": "Monopropellant Hydrazine based with sixteen 1 Newton thrusters",
@@ -330,7 +324,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band (TIC) & VHF",
         "Stabilization": "Three axis body stabilized ( zero momentum) with 4 Reaction Wheels, Magnetic torquers",
         "RCS": "Monopropellant Hydrazine based RCS with 1 Newton thrusters ( 16 Nos.)"
@@ -366,7 +359,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band, X-band",
         "Stabilization": "Three axis body stabilized with 4 Reaction Wheels, Magnetic torquers",
         "RCS": "4 tanks containing Monopropellant Hydrazine based with sixteen 1 N thrusters and one 11 N thruster",
@@ -404,7 +396,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band, X-band",
         "Stabilization": "Three axis body stabilized (zero momentum) with 4 Reaction Wheels, Magnetic torquer",
         "RCS": "Monopropellant Hydrazine based with sixteen 1 N thrusters & one 11N thrusters",
@@ -447,7 +438,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Remote sensing of earth's natural resources. Study of X-ray Astronomy. Periodic calibration of PSLV tracking radar located at tracking stations.",
         "Communication": "S-band",
         "Stabilization": "Three axis body stabilized",
         "RCS": "Combinations of bladder type and surface tension type mass expulsion monopropellant hydrazine system",
@@ -485,7 +475,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Operational Remote Sensing",
         "Communication": "S-band, X-band",
         "Stabilization": "Three axis body stabilized (zero momentum) with 4 Reaction Wheels, Magnetic torquer",
         "RCS": "Monopropellant Hydrazine based with sixteen 1 N thrusters & one 11N thrusters",
@@ -565,7 +554,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Climate & Environment Communication",
-        "Mission": "Meteorological",
         "Spacecraft Mass": "1060 kg mass (at Lift – off) 498 kg (Dry mass)"
       },
       "sourceUrl": "https://www.isro.gov.in/KALPANA_1.html",
@@ -601,7 +589,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Climate & Environment Communication",
-        "Mission": "Telecommunication, broadcasting and Meteorology",
         "Spacecraft Mass": "2,950 kg (Mass at Lift–off) 1,348 kg (Dry mass)",
         "Stabilization": "3 – axis body stabilised in orbit using momentum and reaction wheels, solar flaps, magnetic torquers and eight 10 N and eight 22 N reaction control thrusters",
         "Propulsion": "440 N Liquid Apogee Motor with MON-3 (Mixed Oxides of Nitrogen) and MMH (Mono Methyl Hydrazine) for orbit raising"
@@ -722,7 +709,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Remote Sensing",
         "Onboard Orbit": "900 Watts",
         "Stabilization": "3 - axis body stabilised using high torque reaction wheels, magnetic torquers and thrusters"
       },
@@ -757,7 +743,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Remote Sensing",
         "Stabilization": "3 – axis body stabilised using high torque reaction wheels, magnetic torquers and hydrogen thrusters"
       },
       "sourceUrl": "https://www.isro.gov.in/CARTOSAT_2A.html",
@@ -862,7 +847,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Remote Sensing",
         "Onboard Orbit": "930 Watts",
         "Stabilization": "3 – axis body stabilised based on inputs from star sensors and gyros using Reaction wheels, Magnetic Torquers and Hydrazine Thrusters"
       },
@@ -895,7 +879,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation",
-        "Mission": "Remote Sensing",
         "Orbit altitude at injection": "822 km + 20 km (3 Sigma)",
         "Orbit Inclination": "98.731º + 0.2º",
         "Lift-off Mass": "1206 kg",
@@ -1044,7 +1027,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Climate & Environment Disaster Management System",
-        "Mission": "Meteorological and Search & Rescue Services",
         "Mass At Lift-Off": "2060 kg",
         "Physical Dimensions": "2.4m x 1.6m x 1.5m",
         "Propulsion": "440 Newton Liquid Apogee Motor (LAM) and twelve 22 Newton thrusters with Mono Methyl Hydrazine (MMH) as fuel and mixed Oxides of Nitrogen (MON-3) as oxidizer",
@@ -1697,7 +1679,6 @@
         }
       ],
       "specifications": {
-        "Mission": "Meteorological services Data relay and Satellite Aided Search & Rescue services",
         "Structure": "I-2k platform",
         "Thermal": "6 channel Imager Passive and active thermal control system Bi-annual yaw flip to reduce the thermal load on the passive coolers"
       },
@@ -1900,7 +1881,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Multipurpose Communication, meteorology and Satellite based search and rescue",
         "Communication": "C, extended C and S band",
         "Stabilization": "Three axis body stabilized with two Momentum Wheels & one Reaction Wheel, Magnetic torquers",
         "Propulsion": "Integrated bipropellant system (MMH and N2 04) With sixteen 22 N thrusters and 440 LAM.",
@@ -1941,7 +1921,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Multipurpose Communication, meteorology and Satellite based search and rescue",
         "Communication": "C, extended C and S band",
         "Stabilization": "Three axis body stabilized with two Momentum Wheels & one Reaction Wheel, Magnetic torquers",
         "Propulsion": "Integrated bipropellant system ( MMH and N2 04) With sixteen 22 N thrusters and 440 N LAM.",
@@ -1982,7 +1961,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Communication": "C extended C, S and Ku bands",
         "Stabilization": "Three axis stabilized with two Momen'tum Wheels & one Reaction Wheel, Magnetic torquers",
         "Propulsion": "Integrated bipropellant system ( MMH and N2 04) With sixteen 22N thrusters and 440N LAM.",
@@ -2023,7 +2001,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Communication": "C, extended C, S and Ku bands",
         "Stabilization": "Three axis stabilized with two Momentum Wheels & one Reaction Wheel, Magnetic torquers",
         "Propulsion": "Integrated bipropellan stystem ( MMH and N2 04) With sixteen 22N thrusters and 440N LAM."
@@ -2057,7 +2034,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication and Meteorology",
         "Spacecraft Mass": "2,550 kg (Mass at Lift-off) 1150 kg (Dry mass)"
       },
       "sourceUrl": "https://www.isro.gov.in/INSAT_2E.html",
@@ -2091,7 +2067,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication and Meteorology",
         "Spacecraft Mass": "2,070 (Mass at Lift – off) 970 kg (Dry mass)",
         "Stabilization": "3 – axis body stabilised biased momentum control system using earth sensors, sun sensors, inertial reference unit, momentum / reaction wheels, magnetic torquers and unified bi-propellant thrusters.",
         "Propulsion": "Liquid Apogee Motor with fuel and oxidizer stored in separate titanium tanks and pressurant in Kevlar wound titanium tank."
@@ -2124,8 +2099,7 @@
       "specifications": {
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
-        "Application": "Communication",
-        "Mission": "Communication"
+        "Application": "Communication"
       },
       "sourceUrl": "https://www.isro.gov.in/GSAT_1.html",
       "listingUrl": "https://www.isro.gov.in/SpacecraftMissions.html"
@@ -2158,7 +2132,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Climate & Environment Communication",
-        "Mission": "Communication, broadcasting and Meteorology",
         "Spacecraft Mass": "2,650 kg (Mass at Lift - off) 1218 kg (Dry mass)",
         "Propulsion": "Liquid Apogee Motor with fuel and oxidizer stored in separate titanium tanks and pressurant in Kevlar wound titanium tank."
       },
@@ -2190,8 +2163,7 @@
       "specifications": {
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
-        "Application": "Communication",
-        "Mission": "Communication"
+        "Application": "Communication"
       },
       "sourceUrl": "https://www.isro.gov.in/GSAT_2.html",
       "listingUrl": "https://www.isro.gov.in/SpacecraftMissions.html"
@@ -2222,7 +2194,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Spacecraft Mass": "2,775 kg (Mass at Lift-off) 1218 kg (Dry mass)"
       },
       "sourceUrl": "https://www.isro.gov.in/INSAT_3E.html",
@@ -2258,7 +2229,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Education",
         "Spacecraft Mass": "1950.5 kg mass (at Lift - off) 819.4 kg (Dry mass)",
         "Stabilization": "3 axis body stabilised in orbit using sensors, momentum and reaction wheels, magnetic torquers and eight 10 N & 22N reaction control thrusters.",
         "Propulsion": "440 N Liquid Apogee Motor with MON - 3 and MMH for orbit raising"
@@ -2368,7 +2338,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Stabilization": "It uses 3 earth sensors, 2 digital sun sensors, 8 coarse analog sun sensors, 3 solar panel sun sensors and one sensor processing electronics. The wheels and wheel drive electronics were imported with indigenous wheel interface module to interface the wheel drive electronics and AOCE.",
         "Propulsion": "The propulsion system is employing 16 thrusters, 4 each located on east, west and AY sides and 2 each on north and south sides. There is one 440 N liquid apogee motor (using Mono Methyl Hydrazine (MMH) as fuel and oxides of Nitrogen (MON3 as oxidizer) and three pressurant tanks mounted on the LAM deck."
       },
@@ -2401,7 +2370,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Communication Payload": "12 Ku-band transponders employing 140 W Traveling Wave Tube Amplifiers (TWTA) Ku-band Beacon"
       },
       "sourceUrl": "https://www.isro.gov.in/INSAT_4CR.html",
@@ -2553,7 +2521,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication Navigation",
-        "Mission": "Communication",
         "Physical Dimensions": "2.0 x 1.77 x 3.1m cuboid",
         "Propulsion": "440 Newton Liquid Apogee Motors (LAM) with mono Methyl Hydrazine (MMH) as fuel and Mixed oxides of Nitrogen (MON-3) as oxidizer for orbit raising.",
         "Stabilisation": "3-axis body stabilised in orbit using Earth Sensors, Sun Sensors, Momentum and Reaction Wheels, Magnetic Torquers and eight 10 Newton and eight 22 Newton bipropellant thrusters",
@@ -2589,7 +2556,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Physical Dimensions": "1.485 x 1.480 x 1.446 m cuboid",
         "Propulsion": "440 Newton Liquid Apogee Motors (LAM) with Mono Methyl Hydrazine (MMH) as fuel and Mixed oxides of Nitrogen (MON-3) as oxidizer for orbit raising.",
         "Attitude Orbit Control": "3-axis body stabilised in orbit using Earth Sensors, Sun Sensors, Momentum and Reaction Wheels, Magnetic Torquers and eight 10 Newton and eight 22 Newton bipropellant thrusters",
@@ -2625,7 +2591,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication Navigation",
-        "Mission": "Communication",
         "Physical Dimensions": "2.0 m X 1.77 m X 3.1 m cuboid",
         "Propulsion": "440 Newton Liquid Apogee Motors (LAM) with Mono Methyl Hydrazine (MMH) as fuel and Mixed oxides of Nitrogen (MON-3) as oxidizer for orbit raising.",
         "Stabilisation": "3-axis body stabilised in orbit using Earth Sensors, Sun Sensors, Momentum and Reaction Wheels, Magnetic Torquers and eight 10 Newton and eight 22 Newton bipropellant thrusters",
@@ -2661,7 +2626,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication",
-        "Mission": "Communication",
         "Mass At Lift-Off": "2650 kg",
         "Physical Dimensions": "3.1 m X 1.7 m X 2.0 m",
         "Satbilisation": "3-axis stabilized"
@@ -2811,7 +2775,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication Navigation",
-        "Mission": "Communication and Satellite Navigation",
         "Propulsion": "Bi- propellant System"
       },
       "sourceUrl": "https://www.isro.gov.in/GSAT_15.html",
@@ -3995,7 +3958,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Experimental",
-        "Mission": "Scientific/ Experimental",
         "On board power": "46 Watts",
         "Communication": "VHF band",
         "Stabilization": "Spinstabilize",
@@ -4037,7 +3999,6 @@
       "specifications": {
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
-        "Mission": "Experimental",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized (spin axis controlled)"
       },
@@ -4071,7 +4032,6 @@
       "specifications": {
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
-        "Mission": "Experimental",
         "Communication": "VHF band",
         "Stabilization": "Spin stabilized",
         "Orbital life": "20 months"
@@ -4107,7 +4067,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Communication Experimental",
-        "Mission": "Experimental geostationary communication",
         "Communication": "VHF and C-band",
         "Stabilization": "Three axis stabilized (biased momentum) with Momentum Wheels, Torquers & Hydrazine based Reaction control system"
       },
@@ -4149,7 +4108,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Experimental",
-        "Mission": "Experimental",
         "Communication": "S-band and VHF",
         "Stabilization": "Three axis body stabilized (biased momentum) with a Momentum Wheel and Magnetic Torquer",
         "Propulsion system": "Monopropellant (Hydrazine based) Reaction control system",
@@ -4193,7 +4151,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Earth Observation Experimental",
-        "Mission": "Experimental",
         "Communication": "S-band and VHF",
         "Stabilization": "Three axis body stabilized (biased momentum) with a Momentum Wheel and Magnetic Torquer",
         "Propulsion system": "Monopropellant (Hydrazine based) Reaction Control System"
@@ -4235,7 +4192,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Experimental",
-        "Mission": "Experimental",
         "Communication": "S-band and VHF",
         "Stabilization": "Spin stabilized with a Magnetic Torquer and Magnetic Bias Control"
       },
@@ -4276,7 +4232,6 @@
         "Manufacturer": "ISRO",
         "Owner": "ISRO",
         "Application": "Experimental",
-        "Mission": "Experimental",
         "Communication": "S-band and VHF",
         "RCS": "Monopropellant Hydrazine based with six 1 Newton thrusters",
         "Orbital life": "Two years (nominal)"
