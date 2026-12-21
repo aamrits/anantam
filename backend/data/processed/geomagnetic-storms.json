@@ -4,17 +4,13 @@
   "source": "NOAA Space Weather Prediction Center",
   "sourceUrl": "https://www.spaceweather.gov/products/3-day-forecast",
   "feedUrl": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
-  "issuedAt": "2026 Dec 20 0030 UTC",
-  "fetchedAt": "2026-12-20T06:16:43.676Z",
+  "issuedAt": "2026 Dec 21 0034 UTC",
+  "fetchedAt": "2026-12-21T07:15:27.857Z",
   "maxObservedKp": 3,
-  "maxExpectedKp": 5,
+  "maxExpectedKp": 4.67,
   "stormSeverity": "minor",
-  "rationale": "Periods of G1 (Minor) geomagnetic storming are likely on 20-21 Dec due to the anticipated arrival of a CME from 17 Dec.",
+  "rationale": "Periods of G1 (Minor) geomagnetic storming are likely on 21 Dec due to the anticipated arrival of a CME from 17 Dec.",
   "forecastDays": [
-    {
-      "dateLabel": "Dec 20",
-      "maxKp": 4.33
-    },
     {
       "dateLabel": "Dec 21",
       "maxKp": 3.67
@@ -22,6 +18,10 @@
     {
       "dateLabel": "Dec 22",
       "maxKp": 3.33
+    },
+    {
+      "dateLabel": "Dec 23",
+      "maxKp": 2.33
     }
   ]
 }
