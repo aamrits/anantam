@@ -2,64 +2,43 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-21",
-  "fetchedAt": "2026-12-21T05:36:34.230Z",
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T06:42:15.914Z",
   "summary": {
-    "count": 7,
+    "count": 4,
     "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2013 UX2",
-      "distanceLunar": 26.15
+      "name": "2020 AZ1",
+      "distanceLunar": 22.3
     }
   },
   "asteroids": [
     {
-      "name": "2013 UX2",
-      "diameterM": 6.2,
-      "distanceLunar": 26.15,
+      "name": "2020 AZ1",
+      "diameterM": 20.6,
+      "distanceLunar": 22.3,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2018 RO5",
-      "diameterM": 32.5,
-      "distanceLunar": 83.37,
+      "name": "2017 FZ2",
+      "diameterM": 20.6,
+      "distanceLunar": 109.69,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2009 WQ6",
-      "diameterM": 6.2,
-      "distanceLunar": 92.25,
+      "name": "2000 FX13",
+      "diameterM": 414.5,
+      "distanceLunar": 170.77,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2006 TL",
-      "diameterM": 71.4,
-      "distanceLunar": 141.39,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2015 XG352",
-      "diameterM": 34.2,
-      "distanceLunar": 186.19,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2019 MG2",
-      "diameterM": 160.5,
-      "distanceLunar": 186.21,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2014 YC",
-      "diameterM": 151.2,
-      "distanceLunar": 187.1,
+      "name": "2012 YK",
+      "diameterM": 108,
+      "distanceLunar": 190.24,
       "hazardous": false,
       "vsMoon": "farther"
     }
