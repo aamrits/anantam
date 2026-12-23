@@ -2,43 +2,71 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-22",
-  "fetchedAt": "2026-12-22T06:42:15.914Z",
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T05:58:25.384Z",
   "summary": {
-    "count": 4,
-    "hazardousCount": 0,
+    "count": 8,
+    "hazardousCount": 1,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2020 AZ1",
-      "distanceLunar": 22.3
+      "name": "2003 YR1",
+      "distanceLunar": 36.87
     }
   },
   "asteroids": [
     {
-      "name": "2020 AZ1",
-      "diameterM": 20.6,
-      "distanceLunar": 22.3,
+      "name": "2003 YR1",
+      "diameterM": 156.2,
+      "distanceLunar": 36.87,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2017 FZ2",
-      "diameterM": 20.6,
-      "distanceLunar": 109.69,
+      "name": "208023 (1999 AQ10)",
+      "diameterM": 336.9,
+      "distanceLunar": 77.08,
+      "hazardous": true,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2013 DU",
+      "diameterM": 71.7,
+      "distanceLunar": 86.11,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2000 FX13",
-      "diameterM": 414.5,
-      "distanceLunar": 170.77,
+      "name": "2016 LC2",
+      "diameterM": 188.6,
+      "distanceLunar": 91.42,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2012 YK",
-      "diameterM": 108,
-      "distanceLunar": 190.24,
+      "name": "2018 YA3",
+      "diameterM": 116.8,
+      "distanceLunar": 139.53,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2019 WD",
+      "diameterM": 23.6,
+      "distanceLunar": 142.41,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2014 MR67",
+      "diameterM": 118.5,
+      "distanceLunar": 145.33,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2016 SH35",
+      "diameterM": 45,
+      "distanceLunar": 190.16,
       "hazardous": false,
       "vsMoon": "farther"
     }
