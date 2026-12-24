@@ -2,71 +2,50 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-23",
-  "fetchedAt": "2026-12-23T05:58:25.384Z",
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24T06:00:02.549Z",
   "summary": {
-    "count": 8,
+    "count": 5,
     "hazardousCount": 1,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2003 YR1",
-      "distanceLunar": 36.87
+      "name": "33342 (1998 WT24)",
+      "distanceLunar": 39.38
     }
   },
   "asteroids": [
     {
-      "name": "2003 YR1",
-      "diameterM": 156.2,
-      "distanceLunar": 36.87,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "208023 (1999 AQ10)",
-      "diameterM": 336.9,
-      "distanceLunar": 77.08,
+      "name": "33342 (1998 WT24)",
+      "diameterM": 1070.4,
+      "distanceLunar": 39.38,
       "hazardous": true,
       "vsMoon": "farther"
     },
     {
-      "name": "2013 DU",
-      "diameterM": 71.7,
-      "distanceLunar": 86.11,
+      "name": "2016 BU",
+      "diameterM": 19.7,
+      "distanceLunar": 49.69,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2016 LC2",
-      "diameterM": 188.6,
-      "distanceLunar": 91.42,
+      "name": "2017 WJ16",
+      "diameterM": 55.4,
+      "distanceLunar": 55.25,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2018 YA3",
-      "diameterM": 116.8,
-      "distanceLunar": 139.53,
+      "name": "2015 BF511",
+      "diameterM": 41.8,
+      "distanceLunar": 153.73,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2019 WD",
-      "diameterM": 23.6,
-      "distanceLunar": 142.41,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2014 MR67",
-      "diameterM": 118.5,
-      "distanceLunar": 145.33,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2016 SH35",
-      "diameterM": 45,
-      "distanceLunar": 190.16,
+      "name": "2015 YA1",
+      "diameterM": 54.1,
+      "distanceLunar": 187.42,
       "hazardous": false,
       "vsMoon": "farther"
     }
