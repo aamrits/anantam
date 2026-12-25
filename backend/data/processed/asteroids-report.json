@@ -2,50 +2,50 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-24",
-  "fetchedAt": "2026-12-24T06:00:02.549Z",
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25T05:57:25.316Z",
   "summary": {
     "count": 5,
     "hazardousCount": 1,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "33342 (1998 WT24)",
-      "distanceLunar": 39.38
+      "name": "2019 YZ3",
+      "distanceLunar": 22.85
     }
   },
   "asteroids": [
     {
-      "name": "33342 (1998 WT24)",
-      "diameterM": 1070.4,
-      "distanceLunar": 39.38,
+      "name": "2019 YZ3",
+      "diameterM": 241.8,
+      "distanceLunar": 22.85,
       "hazardous": true,
       "vsMoon": "farther"
     },
     {
-      "name": "2016 BU",
-      "diameterM": 19.7,
-      "distanceLunar": 49.69,
+      "name": "2016 AG9",
+      "diameterM": 89.4,
+      "distanceLunar": 42.69,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2017 WJ16",
-      "diameterM": 55.4,
-      "distanceLunar": 55.25,
+      "name": "2015 YP1",
+      "diameterM": 109.5,
+      "distanceLunar": 93.9,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 BF511",
-      "diameterM": 41.8,
-      "distanceLunar": 153.73,
+      "name": "2019 GC6",
+      "diameterM": 21.6,
+      "distanceLunar": 121.94,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 YA1",
-      "diameterM": 54.1,
-      "distanceLunar": 187.42,
+      "name": "2017 YK1",
+      "diameterM": 45,
+      "distanceLunar": 134.01,
       "hazardous": false,
       "vsMoon": "farther"
     }
