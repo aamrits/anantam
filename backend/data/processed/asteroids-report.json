@@ -2,50 +2,50 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T05:57:25.316Z",
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T05:50:16.909Z",
   "summary": {
     "count": 5,
-    "hazardousCount": 1,
+    "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2019 YZ3",
-      "distanceLunar": 22.85
+      "name": "2009 DT10",
+      "distanceLunar": 75.62
     }
   },
   "asteroids": [
     {
-      "name": "2019 YZ3",
-      "diameterM": 241.8,
-      "distanceLunar": 22.85,
-      "hazardous": true,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2016 AG9",
-      "diameterM": 89.4,
-      "distanceLunar": 42.69,
+      "name": "2009 DT10",
+      "diameterM": 116.3,
+      "distanceLunar": 75.62,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 YP1",
-      "diameterM": 109.5,
-      "distanceLunar": 93.9,
+      "name": "2018 YV",
+      "diameterM": 143.1,
+      "distanceLunar": 91.65,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2019 GC6",
-      "diameterM": 21.6,
-      "distanceLunar": 121.94,
+      "name": "2013 UG1",
+      "diameterM": 130.5,
+      "distanceLunar": 109.96,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2017 YK1",
-      "diameterM": 45,
-      "distanceLunar": 134.01,
+      "name": "2016 QZ1",
+      "diameterM": 118.5,
+      "distanceLunar": 112.31,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2015 YT",
+      "diameterM": 29.2,
+      "distanceLunar": 178.37,
       "hazardous": false,
       "vsMoon": "farther"
     }
