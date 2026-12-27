@@ -2,50 +2,57 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T05:50:16.909Z",
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-27T05:41:55.468Z",
   "summary": {
-    "count": 5,
+    "count": 6,
     "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2009 DT10",
-      "distanceLunar": 75.62
+      "name": "2020 AF2",
+      "distanceLunar": 44.79
     }
   },
   "asteroids": [
     {
-      "name": "2009 DT10",
-      "diameterM": 116.3,
-      "distanceLunar": 75.62,
+      "name": "2020 AF2",
+      "diameterM": 49.4,
+      "distanceLunar": 44.79,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2018 YV",
-      "diameterM": 143.1,
-      "distanceLunar": 91.65,
+      "name": "393569 (2003 JC13)",
+      "diameterM": 374.6,
+      "distanceLunar": 65.27,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2013 UG1",
-      "diameterM": 130.5,
-      "distanceLunar": 109.96,
+      "name": "2012 UE34",
+      "diameterM": 94.1,
+      "distanceLunar": 96.39,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2016 QZ1",
-      "diameterM": 118.5,
-      "distanceLunar": 112.31,
+      "name": "2019 AX11",
+      "diameterM": 43,
+      "distanceLunar": 97.05,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 YT",
-      "diameterM": 29.2,
-      "distanceLunar": 178.37,
+      "name": "2015 UG51",
+      "diameterM": 29.8,
+      "distanceLunar": 126.75,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2010 BB3",
+      "diameterM": 385.1,
+      "distanceLunar": 150.37,
       "hazardous": false,
       "vsMoon": "farther"
     }
