@@ -2,57 +2,64 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T05:41:55.468Z",
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T06:24:32.083Z",
   "summary": {
-    "count": 6,
+    "count": 7,
     "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2020 AF2",
-      "distanceLunar": 44.79
+      "name": "2015 XN",
+      "distanceLunar": 51.04
     }
   },
   "asteroids": [
     {
-      "name": "2020 AF2",
+      "name": "2015 XN",
+      "diameterM": 65.1,
+      "distanceLunar": 51.04,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2020 AM",
       "diameterM": 49.4,
-      "distanceLunar": 44.79,
+      "distanceLunar": 66.12,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "393569 (2003 JC13)",
-      "diameterM": 374.6,
-      "distanceLunar": 65.27,
+      "name": "2018 YC2",
+      "diameterM": 124,
+      "distanceLunar": 66.27,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2012 UE34",
-      "diameterM": 94.1,
-      "distanceLunar": 96.39,
+      "name": "2019 UT9",
+      "diameterM": 838.6,
+      "distanceLunar": 102.39,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2019 AX11",
-      "diameterM": 43,
-      "distanceLunar": 97.05,
+      "name": "2015 PP291",
+      "diameterM": 945.2,
+      "distanceLunar": 145.15,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 UG51",
-      "diameterM": 29.8,
-      "distanceLunar": 126.75,
+      "name": "2008 FS6",
+      "diameterM": 143.1,
+      "distanceLunar": 176.16,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2010 BB3",
-      "diameterM": 385.1,
-      "distanceLunar": 150.37,
+      "name": "2009 SW171",
+      "diameterM": 25.9,
+      "distanceLunar": 190.67,
       "hazardous": false,
       "vsMoon": "farther"
     }
