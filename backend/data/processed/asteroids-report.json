@@ -2,36 +2,29 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-29",
-  "fetchedAt": "2026-12-29T07:02:21.091Z",
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T06:19:43.886Z",
   "summary": {
-    "count": 3,
-    "hazardousCount": 0,
+    "count": 2,
+    "hazardousCount": 1,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2004 EU22",
-      "distanceLunar": 114.33
+      "name": "5693 (1993 EA)",
+      "distanceLunar": 20.64
     }
   },
   "asteroids": [
     {
-      "name": "2004 EU22",
-      "diameterM": 70.7,
-      "distanceLunar": 114.33,
-      "hazardous": false,
+      "name": "5693 (1993 EA)",
+      "diameterM": 1894.7,
+      "distanceLunar": 20.64,
+      "hazardous": true,
       "vsMoon": "farther"
     },
     {
-      "name": "2017 TH2",
-      "diameterM": 7.5,
-      "distanceLunar": 161.11,
-      "hazardous": false,
-      "vsMoon": "farther"
-    },
-    {
-      "name": "2019 KG2",
-      "diameterM": 28.4,
-      "distanceLunar": 185.67,
+      "name": "2016 AG65",
+      "diameterM": 89.9,
+      "distanceLunar": 114.37,
       "hazardous": false,
       "vsMoon": "farther"
     }
