@@ -2,29 +2,43 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-30",
-  "fetchedAt": "2026-12-30T06:19:43.886Z",
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T06:16:25.658Z",
   "summary": {
-    "count": 2,
-    "hazardousCount": 1,
+    "count": 4,
+    "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "5693 (1993 EA)",
-      "distanceLunar": 20.64
+      "name": "2016 AO9",
+      "distanceLunar": 93.14
     }
   },
   "asteroids": [
     {
-      "name": "5693 (1993 EA)",
-      "diameterM": 1894.7,
-      "distanceLunar": 20.64,
-      "hazardous": true,
+      "name": "2016 AO9",
+      "diameterM": 149.1,
+      "distanceLunar": 93.14,
+      "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2016 AG65",
-      "diameterM": 89.9,
-      "distanceLunar": 114.37,
+      "name": "2015 NG13",
+      "diameterM": 45,
+      "distanceLunar": 123.32,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2017 DB",
+      "diameterM": 17.1,
+      "distanceLunar": 139.64,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2014 UN114",
+      "diameterM": 54.1,
+      "distanceLunar": 178.16,
       "hazardous": false,
       "vsMoon": "farther"
     }
