@@ -2,43 +2,92 @@
   "schemaVersion": 1,
   "source": "NASA NeoWs",
   "sourceUrl": "https://api.nasa.gov/",
-  "date": "2026-12-31",
-  "fetchedAt": "2026-12-31T06:16:25.658Z",
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-01T06:50:26.862Z",
   "summary": {
-    "count": 4,
+    "count": 11,
     "hazardousCount": 0,
     "closerThanMoonCount": 0,
     "closest": {
-      "name": "2016 AO9",
-      "distanceLunar": 93.14
+      "name": "2008 BX2",
+      "distanceLunar": 43.16
     }
   },
   "asteroids": [
     {
-      "name": "2016 AO9",
-      "diameterM": 149.1,
-      "distanceLunar": 93.14,
+      "name": "2008 BX2",
+      "diameterM": 81.9,
+      "distanceLunar": 43.16,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2015 NG13",
-      "diameterM": 45,
-      "distanceLunar": 123.32,
+      "name": "2004 XO29",
+      "diameterM": 275.1,
+      "distanceLunar": 73.91,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2017 DB",
-      "diameterM": 17.1,
-      "distanceLunar": 139.64,
+      "name": "2013 FZ7",
+      "diameterM": 113.1,
+      "distanceLunar": 89.83,
       "hazardous": false,
       "vsMoon": "farther"
     },
     {
-      "name": "2014 UN114",
-      "diameterM": 54.1,
-      "distanceLunar": 178.16,
+      "name": "2007 YN56",
+      "diameterM": 108,
+      "distanceLunar": 123.36,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "163454 (2002 RN129)",
+      "diameterM": 648,
+      "distanceLunar": 132.78,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2017 EH1",
+      "diameterM": 94.5,
+      "distanceLunar": 141.85,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2006 FE",
+      "diameterM": 371.1,
+      "distanceLunar": 144.81,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "613397 (2006 FE)",
+      "diameterM": 374.6,
+      "distanceLunar": 144.81,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2019 AJ8",
+      "diameterM": 96.7,
+      "distanceLunar": 145.23,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2019 WR6",
+      "diameterM": 214.6,
+      "distanceLunar": 174.1,
+      "hazardous": false,
+      "vsMoon": "farther"
+    },
+    {
+      "name": "2015 XV169",
+      "diameterM": 271.4,
+      "distanceLunar": 177.35,
       "hazardous": false,
       "vsMoon": "farther"
     }
