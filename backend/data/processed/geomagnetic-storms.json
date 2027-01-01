@@ -4,23 +4,23 @@
   "source": "NOAA Space Weather Prediction Center",
   "sourceUrl": "https://www.spaceweather.gov/products/3-day-forecast",
   "feedUrl": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
-  "issuedAt": "2026 Dec 31 0030 UTC",
-  "fetchedAt": "2026-12-31T07:56:38.024Z",
+  "issuedAt": "2027 Jan 01 0030 UTC",
+  "fetchedAt": "2027-01-01T08:14:51.429Z",
   "maxObservedKp": 4,
   "maxExpectedKp": 5,
   "stormSeverity": "minor",
-  "rationale": "G1 (Minor) geomagnetic storms are likely on 31 Dec due to ongoing coronal hole high speed stream (CH HSS) effects. G1 (Minor) geomagnetic storms are likely again on 01 Dec due to combined effects from continued CH HSS influences and a anticipated glancing blow from a large, fast CME that resulted from a filament eruption on 29 Dec.",
+  "rationale": "G1 (Minor) or greater geomagnetic storms are likely on 01 Jan due to potential -CH HSS influence. No significant transient or recurrent solar wind features are forecast.",
   "forecastDays": [
-    {
-      "dateLabel": "Dec 31",
-      "maxKp": 4
-    },
     {
       "dateLabel": "Jan 01",
       "maxKp": 4.33
     },
     {
       "dateLabel": "Jan 02",
+      "maxKp": 3.33
+    },
+    {
+      "dateLabel": "Jan 03",
       "maxKp": 3.33
     }
   ]
