@@ -4,24 +4,24 @@
   "source": "NOAA Space Weather Prediction Center",
   "sourceUrl": "https://www.spaceweather.gov/products/3-day-forecast",
   "feedUrl": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
-  "issuedAt": "2027 Jan 01 0030 UTC",
-  "fetchedAt": "2027-01-01T08:14:51.429Z",
+  "issuedAt": "2027 Jan 02 0030 UTC",
+  "fetchedAt": "2027-01-02T07:43:27.582Z",
   "maxObservedKp": 4,
-  "maxExpectedKp": 5,
-  "stormSeverity": "minor",
-  "rationale": "G1 (Minor) or greater geomagnetic storms are likely on 01 Jan due to potential -CH HSS influence. No significant transient or recurrent solar wind features are forecast.",
+  "maxExpectedKp": 3.67,
+  "stormSeverity": "none",
+  "rationale": "No G1 (Minor) or greater geomagnetic storms are expected. However, continued -CH HSS influences will keep activity levels elevated, with a chance for isolated G1 storming periods on 02 Jan.",
   "forecastDays": [
     {
-      "dateLabel": "Jan 01",
-      "maxKp": 4.33
-    },
-    {
       "dateLabel": "Jan 02",
-      "maxKp": 3.33
+      "maxKp": 3.67
     },
     {
       "dateLabel": "Jan 03",
-      "maxKp": 3.33
+      "maxKp": 2.67
+    },
+    {
+      "dateLabel": "Jan 04",
+      "maxKp": 2.67
     }
   ]
 }
